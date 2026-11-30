@@ -1,8 +1,8 @@
 {
   "Author": "Taurenkey (Puni.sh)",
   "Name": "Saucy",
-  "Punchline": "When working for MGP is too much effort.",
-  "Description": "Automates certain Gold Saucer mini-games.",
+  "Punchline": "為金碟幣打工太費力的時候。",
+  "Description": "自動進行部分金碟遊樂園小遊戲。",
   "InternalName": "Saucy",
   "IconUrl": "https://love.puni.sh/resources/saucy.png",
   "RepoUrl": "https://github.com/PunishXIV/Saucy",

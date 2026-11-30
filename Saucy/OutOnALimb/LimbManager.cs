@@ -451,37 +451,37 @@ public unsafe class LimbManager : IDisposable
     public void DrawSettings()
     {
         var save = false;
-        ImGuiEx.TextWrapped($"How to use: enable module, walk up to the Out on a Limb machine in Gold Saucer, input number of games you want to play to play automatically or access the machine manually to play one game.");
+        ImGuiEx.TextWrapped(Loc.T($"How to use: enable module, walk up to the Out on a Limb machine in Gold Saucer, input number of games you want to play to play automatically or access the machine manually to play one game."));
         if (TidyChat)
-            ImGuiEx.TextWrapped(ImGuiColors.DalamudRed, $@"Tidychat Warning: Please ensure you do not have ""You sense something..."" messages (Advanced -> System messages) hidden or this will not work");
+            ImGuiEx.TextWrapped(ImGuiColors.DalamudRed, Loc.T($@"Tidychat Warning: Please ensure you do not have ""You sense something..."" messages (Advanced -> System messages) hidden or this will not work"));
         ImGui.Separator();
-        save |= ImGui.Checkbox($"Enable", ref Cfg.EnableLimb);
+        save |= ImGui.Checkbox(Loc.T($"Enable"), ref Cfg.EnableLimb);
         ImGui.SetNextItemWidth(100f);
-        ImGui.InputInt("Games to play", ref GamesToPlay.ValidateRange(0, 9999));
+        ImGui.InputInt(Loc.T("Games to play"), ref GamesToPlay.ValidateRange(0, 9999));
         ImGui.SameLine();
-        if (ImGui.Button("Max")) GamesToPlay = 9999;
-        ImGui.Checkbox($"Stop at next double down", ref Exit);
+        if (ImGui.Button(Loc.T("Max"))) GamesToPlay = 9999;
+        ImGui.Checkbox(Loc.T($"Stop at next double down"), ref Exit);
 
         ImGui.Separator();
         ImGui.SetNextItemWidth(100f);
-        save |= ImGuiEx.EnumCombo("Difficulty", ref Cfg.LimbDifficulty);
+        save |= ImGuiEx.EnumCombo(Loc.T("Difficulty"), ref Cfg.LimbDifficulty);
         ImGui.SetNextItemWidth(100f);
-        save |= ImGuiEx.SliderInt($"Tolerance", ref Cfg.Tolerance.ValidateRange(1, 4), 1, 4);
+        save |= ImGuiEx.SliderInt(Loc.T($"Tolerance"), ref Cfg.Tolerance.ValidateRange(1, 4), 1, 4);
         ImGui.SameLine();
-        if (ImGui.Button("Default##1")) Cfg.Tolerance = new LimbConfig().Tolerance;
+        if (ImGui.Button(Loc.T("Default##1"))) Cfg.Tolerance = new LimbConfig().Tolerance;
         var req = CalcRequiredFPS();
         var current = ImGui.GetIO().Framerate;
         var delta = current - req;
-        ImGuiEx.TextWrapped(delta > -1 ? ImGuiColors.ParsedGreen : (delta > -(req * 0.15f) ? ImGuiColors.DalamudYellow : ImGuiColors.DalamudRed), $"Required framerate: {req}\nYour framerate: {(int)current}");
-        ImGuiEx.TextWrapped($"Reducing tolerance or difficulty will reduce required framerate.");
+        ImGuiEx.TextWrapped(delta > -1 ? ImGuiColors.ParsedGreen : (delta > -(req * 0.15f) ? ImGuiColors.DalamudYellow : ImGuiColors.DalamudRed), Loc.F("Required framerate: {0}\nYour framerate: {1}", req, (int)current));
+        ImGuiEx.TextWrapped(Loc.T($"Reducing tolerance or difficulty will reduce required framerate."));
         ImGui.SetNextItemWidth(100f);
-        save |= ImGui.DragInt($"Step", ref Cfg.Step, 0.05f);
+        save |= ImGui.DragInt(Loc.T($"Step"), ref Cfg.Step, 0.05f);
         ImGui.SameLine();
-        if (ImGui.Button("Default##2")) Cfg.Step = new LimbConfig().Step;
+        if (ImGui.Button(Loc.T("Default##2"))) Cfg.Step = new LimbConfig().Step;
         ImGui.SetNextItemWidth(100f);
-        save |= ImGui.DragInt($"Stop at remaining time with big win", ref Cfg.StopAt, 0.5f);
+        save |= ImGui.DragInt(Loc.T($"Stop at remaining time with big win"), ref Cfg.StopAt, 0.5f);
         ImGui.SetNextItemWidth(100f);
-        save |= ImGui.DragInt($"Stop at remaining time with little win", ref Cfg.HardStopAt, 0.5f);
+        save |= ImGui.DragInt(Loc.T($"Stop at remaining time with little win"), ref Cfg.HardStopAt, 0.5f);
 
         if (save) C.Save();
     }
@@ -507,9 +507,9 @@ public unsafe class LimbManager : IDisposable
                 var reference = addon->GetNodeById(NodeIDs[Cfg.LimbDifficulty]);
                 var cursor = addon->GetNodeById(39);
                 var iCursor = 400 - cursor->Height;
-                if (iCursor > reference->Y && iCursor < reference->Y + Heights[Cfg.LimbDifficulty]) ImGuiEx.Text($"Yes");
-                ImGuiEx.Text($"Reference: {reference->Y}");
-                ImGuiEx.Text($"Cursor: {cursor->Height}");
+                if (iCursor > reference->Y && iCursor < reference->Y + Heights[Cfg.LimbDifficulty]) ImGuiEx.Text(Loc.T($"Yes"));
+                ImGuiEx.Text(Loc.F("Reference: {0}", reference->Y));
+                ImGuiEx.Text(Loc.F("Cursor: {0}", cursor->Height));
             }
         }
         {
@@ -518,26 +518,26 @@ public unsafe class LimbManager : IDisposable
                 var reader = new ReaderMiniGameBotanist(addon);
                 var button = addon->GetComponentButtonById(24);
                 var cursor = GetCursor();
-                ImGuiEx.Text($"Cursor: {cursor}");
-                ImGui.Checkbox("Only request", ref OnlyRequest);
+                ImGuiEx.Text(Loc.F("Cursor: {0}", cursor));
+                ImGui.Checkbox(Loc.T("Only request"), ref OnlyRequest);
                 ImGui.SetNextItemWidth(100f);
-                ImGui.InputInt("Request input", ref RequestInput);
+                ImGui.InputInt(Loc.T("Request input"), ref RequestInput);
                 ImGui.SameLine();
-                if (ImGui.Button("Request")) Request = RequestInput;
+                if (ImGui.Button(Loc.T("Request"))) Request = RequestInput;
                 ImGui.SameLine();
-                if (ImGui.Button("Reset")) Request = null;
-                ImGuiEx.Text($"Button enabled: {button->IsEnabled}");
-                ImGuiEx.Text($"Seconds remaining: {reader.SecondsRemaining}");
-                if (ImGui.Button("Click"))
+                if (ImGui.Button(Loc.T("Reset"))) Request = null;
+                ImGuiEx.Text(Loc.F("Button enabled: {0}", button->IsEnabled));
+                ImGuiEx.Text(Loc.F("Seconds remaining: {0}", reader.SecondsRemaining));
+                if (ImGui.Button(Loc.T("Click")))
                 {
                     if (button->IsEnabled)
                     {
                         button->ClickAddonButton(addon);
                     }
                 }
-                ImGuiEx.Text($"Next: {Next}, MinIndex: {MinIndex}, rec={RecordMinIndex}");
-                ImGuiEx.Text($"Starting points:\n{StartingPoints.Print(", ")}");
-                ImGuiEx.Text($"Results:\n{Results.Select(x => $"{x.Position}={x.Power}").Print("\n")}");
+                ImGuiEx.Text(Loc.F("Next: {0}, MinIndex: {1}, rec={2}", Next, MinIndex, RecordMinIndex));
+                ImGuiEx.Text(Loc.F("Starting points:\n{0}", StartingPoints.Print(", ")));
+                ImGuiEx.Text(Loc.F("Results:\n{0}", Results.Select(x => $"{x.Position}={x.Power}").Print("\n")));
             }
         }
     }

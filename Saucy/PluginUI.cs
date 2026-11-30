@@ -46,19 +46,19 @@ public unsafe class PluginUI : Window
     public override void Draw()
     {
         ImGuiEx.EzTabBar("###Games",
-            ("Cuff-a-Cur", DrawCufTab, null, false),
-            ("Triple Triad", DrawTriadTab, null, false),
-            ("Out on a Limb", () =>
+            (Loc.T("Cuff-a-Cur"), DrawCufTab, null, false),
+            (Loc.T("Triple Triad"), DrawTriadTab, null, false),
+            (Loc.T("Out on a Limb"), () =>
             {
                 ImGuiEx.EzTabBar("Out on a Limb",
-                    ("Main", P.LimbManager.DrawSettings, null, false),
-                    ("Debug", P.LimbManager.DrawDebug, null, false));
+                    (Loc.T("Main"), P.LimbManager.DrawSettings, null, false),
+                    (Loc.T("Debug"), P.LimbManager.DrawDebug, null, false));
             }, null, false),
-            ("Other Games", DrawOtherGamesTab, null, false),
-            ("Stats", DrawStatsTab, null, false),
-            ("About", () => AboutTab.Draw("Saucy"), null, false)
+            (Loc.T("Other Games"), DrawOtherGamesTab, null, false),
+            (Loc.T("Stats"), DrawStatsTab, null, false),
+            (Loc.T("About"), () => AboutTab.Draw("Saucy"), null, false)
 #if DEBUG
-            , ("Debug", DrawDebugTab, null, false)
+            , (Loc.T("Debug"), DrawDebugTab, null, false)
 #endif
             );
     }
@@ -67,7 +67,7 @@ public unsafe class PluginUI : Window
     {
         //ImGui.Checkbox("Enable Air Force One Module", ref AirForceOneModule.ModuleEnabled);
 
-        if (ImGui.Checkbox("Enable Slice is Right Module", ref C.SliceIsRightModuleEnabled))
+        if (ImGui.Checkbox(Loc.T("Enable Slice is Right Module"), ref C.SliceIsRightModuleEnabled))
         {
             if (C.SliceIsRightModuleEnabled)
                 C.EnabledModules.Add(ModuleManager.GetModule<SliceIsRight>().InternalName);
@@ -75,7 +75,7 @@ public unsafe class PluginUI : Window
                 C.EnabledModules.Remove(ModuleManager.GetModule<SliceIsRight>().InternalName);
         }
 
-        if (ImGui.Checkbox("Enable Auto Mini-Cactpot", ref C.EnableAutoMiniCactpot))
+        if (ImGui.Checkbox(Loc.T("Enable Auto Mini-Cactpot"), ref C.EnableAutoMiniCactpot))
         {
             if (C.EnableAutoMiniCactpot)
                 C.EnabledModules.Add(ModuleManager.GetModule<MiniCactpot.MiniCactpot>().InternalName);
@@ -83,7 +83,7 @@ public unsafe class PluginUI : Window
                 C.EnabledModules.Remove(ModuleManager.GetModule<MiniCactpot.MiniCactpot>().InternalName);
         }
 
-        if (ImGui.Checkbox("Enable Any Way the Wind Blows Module", ref C.AnyWayTheWindowBlowsModuleEnabled))
+        if (ImGui.Checkbox(Loc.T("Enable Any Way the Wind Blows Module"), ref C.AnyWayTheWindowBlowsModuleEnabled))
         {
             if (C.AnyWayTheWindowBlowsModuleEnabled)
                 C.EnabledModules.Add(ModuleManager.GetModule<AnyWayTheWindBlows>().InternalName);
@@ -96,7 +96,7 @@ public unsafe class PluginUI : Window
     {
         if (ImGui.BeginTabBar("Stats"))
         {
-            if (ImGui.BeginTabItem("Lifetime"))
+            if (ImGui.BeginTabItem(Loc.T("Lifetime")))
             {
                 DrawStatsTab(C.Stats, out var reset);
 
@@ -108,7 +108,7 @@ public unsafe class PluginUI : Window
 
                 ImGui.EndTabItem();
             }
-            if (ImGui.BeginTabItem("Session"))
+            if (ImGui.BeginTabItem(Loc.T("Session")))
             {
                 DrawStatsTab(C.SessionStats, out var reset);
                 if (reset)
@@ -124,19 +124,19 @@ public unsafe class PluginUI : Window
     {
         if (ImGui.BeginTabBar("Games"))
         {
-            if (ImGui.BeginTabItem("Cuff-a-Cur"))
+            if (ImGui.BeginTabItem(Loc.T("Cuff-a-Cur")))
             {
                 DrawCuffStats(stat);
                 ImGui.EndTabItem();
             }
 
-            if (ImGui.BeginTabItem("Triple Triad"))
+            if (ImGui.BeginTabItem(Loc.T("Triple Triad")))
             {
                 DrawTTStats(stat);
                 ImGui.EndTabItem();
             }
 
-            if (ImGui.BeginTabItem($"Out on a Limb"))
+            if (ImGui.BeginTabItem(Loc.T($"Out on a Limb")))
             {
                 DrawLimbStats(stat);
                 ImGui.EndTabItem();
@@ -146,7 +146,7 @@ public unsafe class PluginUI : Window
         }
 
         ImGui.PushItemWidth(ImGui.GetContentRegionAvail().X);
-        reset = ImGui.Button("RESET STATS (Hold Ctrl)", new Vector2(ImGui.GetContentRegionAvail().X, ImGui.GetContentRegionAvail().Y)) && ImGui.GetIO().KeyCtrl;
+        reset = ImGui.Button(Loc.T("RESET STATS (Hold Ctrl)"), new Vector2(ImGui.GetContentRegionAvail().X, ImGui.GetContentRegionAvail().Y)) && ImGui.GetIO().KeyCtrl;
     }
 
     private void DrawLimbStats(Stats stat)
@@ -154,14 +154,14 @@ public unsafe class PluginUI : Window
         ImGui.BeginChild("Limb Stats", new Vector2(0, ImGui.GetContentRegionAvail().Y - 30f), true);
         ImGui.Columns(3, default, false);
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText(ImGuiColors.DalamudRed, "Out on a Limb", true);
+        ImGuiEx.CenterColumnText(ImGuiColors.DalamudRed, Loc.T("Out on a Limb"), true);
         ImGuiHelpers.ScaledDummy(10f);
         ImGui.Columns(2, default, false);
         ImGui.NextColumn();
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("Games Played", true);
+        ImGuiEx.CenterColumnText(Loc.T("Games Played"), true);
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("MGP Won", true);
+        ImGuiEx.CenterColumnText(Loc.T("MGP Won"), true);
         ImGui.NextColumn();
         ImGuiEx.CenterColumnText($"{stat.LimbGamesPlayed:N0}");
         ImGui.NextColumn();
@@ -175,12 +175,12 @@ public unsafe class PluginUI : Window
         ImGui.BeginChild("Cuff Stats", new Vector2(0, ImGui.GetContentRegionAvail().Y - 30f), true);
         ImGui.Columns(3, default, false);
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText(ImGuiColors.DalamudRed, "Cuff-a-cur", true);
+        ImGuiEx.CenterColumnText(ImGuiColors.DalamudRed, Loc.T("Cuff-a-cur"), true);
         ImGuiHelpers.ScaledDummy(10f);
         ImGui.NextColumn();
         ImGui.NextColumn();
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("Games Played", true);
+        ImGuiEx.CenterColumnText(Loc.T("Games Played"), true);
         ImGui.NextColumn();
         ImGui.NextColumn();
         ImGui.NextColumn();
@@ -188,11 +188,11 @@ public unsafe class PluginUI : Window
         ImGui.NextColumn();
         ImGui.NextColumn();
         ImGui.Spacing();
-        ImGuiEx.CenterColumnText("BRUISING!", true);
+        ImGuiEx.CenterColumnText(Loc.T("BRUISING!"), true);
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("PUNISHING!!", true);
+        ImGuiEx.CenterColumnText(Loc.T("PUNISHING!!"), true);
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("BRUTAL!!!!", true);
+        ImGuiEx.CenterColumnText(Loc.T("BRUTAL!!!!"), true);
         ImGui.NextColumn();
         ImGuiEx.CenterColumnText($"{stat.CuffBruisings:N0}");
         ImGui.NextColumn();
@@ -201,7 +201,7 @@ public unsafe class PluginUI : Window
         ImGuiEx.CenterColumnText($"{stat.CuffBrutals:N0}");
         ImGui.NextColumn();
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("MGP Won", true);
+        ImGuiEx.CenterColumnText(Loc.T("MGP Won"), true);
         ImGui.NextColumn();
         ImGui.NextColumn();
         ImGui.NextColumn();
@@ -215,12 +215,12 @@ public unsafe class PluginUI : Window
         ImGui.BeginChild("TT Stats", new Vector2(0, ImGui.GetContentRegionAvail().Y - 30f), true);
         ImGui.Columns(3, default, false);
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText(ImGuiColors.DalamudRed, "Triple Triad", true);
+        ImGuiEx.CenterColumnText(ImGuiColors.DalamudRed, Loc.T("Triple Triad"), true);
         ImGuiHelpers.ScaledDummy(10f);
         ImGui.NextColumn();
         ImGui.NextColumn();
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("Games Played", true);
+        ImGuiEx.CenterColumnText(Loc.T("Games Played"), true);
         ImGui.NextColumn();
         ImGui.NextColumn();
         ImGui.NextColumn();
@@ -228,11 +228,11 @@ public unsafe class PluginUI : Window
         ImGui.NextColumn();
         ImGui.NextColumn();
         ImGui.Spacing();
-        ImGuiEx.CenterColumnText("Wins", true);
+        ImGuiEx.CenterColumnText(Loc.T("Wins"), true);
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("Losses", true);
+        ImGuiEx.CenterColumnText(Loc.T("Losses"), true);
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("Draws", true);
+        ImGuiEx.CenterColumnText(Loc.T("Draws"), true);
         ImGui.NextColumn();
         ImGuiEx.CenterColumnText($"{stat.GamesWonWithSaucy:N0}");
         ImGui.NextColumn();
@@ -240,13 +240,13 @@ public unsafe class PluginUI : Window
         ImGui.NextColumn();
         ImGuiEx.CenterColumnText($"{stat.GamesDrawnWithSaucy:N0}");
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("Win Rate", true);
+        ImGuiEx.CenterColumnText(Loc.T("Win Rate"), true);
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("Cards Won", true);
+        ImGuiEx.CenterColumnText(Loc.T("Cards Won"), true);
         ImGui.NextColumn();
         if (stat.NPCsPlayed.Count > 0)
         {
-            ImGuiEx.CenterColumnText("Most Played NPC", true);
+            ImGuiEx.CenterColumnText(Loc.T("Most Played NPC"), true);
             ImGui.NextColumn();
         }
         else
@@ -269,25 +269,25 @@ public unsafe class PluginUI : Window
         if (stat.NPCsPlayed.Count > 0)
         {
             ImGuiEx.CenterColumnText($"{stat.NPCsPlayed.OrderByDescending(x => x.Value).First().Key}");
-            ImGuiEx.CenterColumnText($"{stat.NPCsPlayed.OrderByDescending(x => x.Value).First().Value:N0} times");
+            ImGuiEx.CenterColumnText(Loc.F("{0:N0} times", stat.NPCsPlayed.OrderByDescending(x => x.Value).First().Value));
             ImGui.NextColumn();
             ImGui.NextColumn();
             ImGui.NextColumn();
         }
 
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("MGP Won", true);
+        ImGuiEx.CenterColumnText(Loc.T("MGP Won"), true);
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText("Total Card Drop Value", true);
+        ImGuiEx.CenterColumnText(Loc.T("Total Card Drop Value"), true);
         ImGui.NextColumn();
         if (stat.CardsWon.Count > 0)
         {
-            ImGuiEx.CenterColumnText("Most Won Card", true);
+            ImGuiEx.CenterColumnText(Loc.T("Most Won Card"), true);
         }
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText($"{stat.MGPWon:N0} MGP");
+        ImGuiEx.CenterColumnText(Loc.F("{0:N0} MGP", stat.MGPWon));
         ImGui.NextColumn();
-        ImGuiEx.CenterColumnText($"{GetDroppedCardValues(stat):N0} MGP");
+        ImGuiEx.CenterColumnText(Loc.F("{0:N0} MGP", GetDroppedCardValues(stat)));
         ImGui.NextColumn();
         if (stat.CardsWon.Count > 0)
         {
@@ -295,7 +295,7 @@ public unsafe class PluginUI : Window
             ImGui.NextColumn();
             ImGui.NextColumn();
             ImGui.NextColumn();
-            ImGuiEx.CenterColumnText($"{stat.CardsWon.OrderByDescending(x => x.Value).First().Value:N0} times");
+            ImGuiEx.CenterColumnText(Loc.F("{0:N0} times", stat.CardsWon.OrderByDescending(x => x.Value).First().Value));
         }
 
         ImGui.Columns(1);
@@ -315,10 +315,10 @@ public unsafe class PluginUI : Window
     {
         var enabled = TriadAutomater.ModuleEnabled;
 
-        ImGui.TextWrapped(@"How to use: Challenge an NPC you wish to play cards with. Once you have initiated the challenge, click ""Enable Triad Module"".");
+        ImGui.TextWrapped(Loc.T(@"How to use: Challenge an NPC you wish to play cards with. Once you have initiated the challenge, click ""Enable Triad Module""."));
         ImGui.Separator();
 
-        if (ImGui.Checkbox("Enable Triad Module", ref enabled))
+        if (ImGui.Checkbox(Loc.T("Enable Triad Module"), ref enabled))
         {
             TriadAutomater.ModuleEnabled = enabled;
 
@@ -328,7 +328,7 @@ public unsafe class PluginUI : Window
 
         var autoOpen = C.OpenAutomatically;
 
-        if (ImGui.Checkbox("Open Saucy When Challenging an NPC", ref autoOpen))
+        if (ImGui.Checkbox(Loc.T("Open Saucy When Challenging an NPC"), ref autoOpen))
         {
             C.OpenAutomatically = autoOpen;
             C.Save();
@@ -339,7 +339,7 @@ public unsafe class PluginUI : Window
         if (Saucy.TTSolver.profileGS.GetPlayerDecks().Count() > 0)
         {
             var useAutoDeck = C.UseRecommendedDeck;
-            if (ImGui.Checkbox("Automatically choose your deck with the best win chance", ref useAutoDeck))
+            if (ImGui.Checkbox(Loc.T("Automatically choose your deck with the best win chance"), ref useAutoDeck))
             {
                 C.UseRecommendedDeck = useAutoDeck;
                 C.Save();
@@ -358,7 +358,7 @@ public unsafe class PluginUI : Window
                     preview = selectedDeck >= 0 ? Saucy.TTSolver.profileGS.GetPlayerDecks()[selectedDeck].name : string.Empty;
                 }
 
-                if (ImGui.BeginCombo("Select Deck", preview))
+                if (ImGui.BeginCombo(Loc.T("Select Deck"), preview))
                 {
                     if (ImGui.Selectable(""))
                     {
@@ -383,17 +383,17 @@ public unsafe class PluginUI : Window
         }
         else
         {
-            ImGui.TextWrapped("Please initiate a challenge with an NPC to populate your deck list.");
+            ImGui.TextWrapped(Loc.T("Please initiate a challenge with an NPC to populate your deck list."));
         }
 
-        if (ImGui.Checkbox("Play X Amount of Times", ref TriadAutomater.PlayXTimes) && (TriadAutomater.NumberOfTimes <= 0 || TriadAutomater.PlayUntilCardDrops || TriadAutomater.PlayUntilAllCardsDropOnce))
+        if (ImGui.Checkbox(Loc.T("Play X Amount of Times"), ref TriadAutomater.PlayXTimes) && (TriadAutomater.NumberOfTimes <= 0 || TriadAutomater.PlayUntilCardDrops || TriadAutomater.PlayUntilAllCardsDropOnce))
         {
             TriadAutomater.NumberOfTimes = 1;
             TriadAutomater.PlayUntilCardDrops = false;
             TriadAutomater.PlayUntilAllCardsDropOnce = false;
         }
 
-        if (ImGui.Checkbox("Play Until Any Cards Drop", ref TriadAutomater.PlayUntilCardDrops) && (TriadAutomater.NumberOfTimes <= 0 || TriadAutomater.PlayXTimes || TriadAutomater.PlayUntilAllCardsDropOnce))
+        if (ImGui.Checkbox(Loc.T("Play Until Any Cards Drop"), ref TriadAutomater.PlayUntilCardDrops) && (TriadAutomater.NumberOfTimes <= 0 || TriadAutomater.PlayXTimes || TriadAutomater.PlayUntilAllCardsDropOnce))
         {
             TriadAutomater.NumberOfTimes = 1;
             TriadAutomater.PlayXTimes = false;
@@ -409,7 +409,7 @@ public unsafe class PluginUI : Window
             CurrentNPC = null;
         }
 
-        if (ImGui.Checkbox($"Play Until All Cards Drop from NPC at Least X Times {(CurrentNPC is null ? "" : $"({TriadNpcDB.Get().FindByID(CurrentNPC.npcId).Name.GetLocalized()})")}", ref TriadAutomater.PlayUntilAllCardsDropOnce))
+        if (ImGui.Checkbox(Loc.F("Play Until All Cards Drop from NPC at Least X Times {0}", (CurrentNPC is null ? "" : $"({TriadNpcDB.Get().FindByID(CurrentNPC.npcId).Name.GetLocalized()})")), ref TriadAutomater.PlayUntilAllCardsDropOnce))
         {
             TriadAutomater.TempCardsWonList.Clear();
             TriadAutomater.PlayUntilCardDrops = false;
@@ -422,7 +422,7 @@ public unsafe class PluginUI : Window
         if (TriadAutomater.PlayUntilAllCardsDropOnce)
         {
             ImGui.SameLine();
-            if (ImGui.Checkbox("Only Unobtained Cards", ref onlyUnobtained))
+            if (ImGui.Checkbox(Loc.T("Only Unobtained Cards"), ref onlyUnobtained))
             {
                 TriadAutomater.TempCardsWonList.Clear();
                 C.OnlyUnobtainedCards = onlyUnobtained;
@@ -446,7 +446,7 @@ public unsafe class PluginUI : Window
             if (C.OnlyUnobtainedCards && TriadAutomater.TempCardsWonList.Count == 0)
             {
                 ImGui.PushStyleColor(ImGuiCol.Text, ImGuiColors.DalamudRed);
-                ImGui.TextWrapped($@"You already have all cards from this NPC. This feature will not work until you untick ""Only Unobtained Cards"" or choose a different NPC.");
+                ImGui.TextWrapped(Loc.T($@"You already have all cards from this NPC. This feature will not work until you untick ""Only Unobtained Cards"" or choose a different NPC."));
                 ImGui.PopStyleColor();
             }
             ImGui.Unindent();
@@ -455,7 +455,7 @@ public unsafe class PluginUI : Window
         if (TriadAutomater.PlayXTimes || TriadAutomater.PlayUntilCardDrops || TriadAutomater.PlayUntilAllCardsDropOnce)
         {
             ImGui.PushItemWidth(150f);
-            ImGui.Text("How many times:");
+            ImGui.Text(Loc.T("How many times:"));
             ImGui.SameLine();
 
             if (ImGui.InputInt("###NumberOfTimes", ref TriadAutomater.NumberOfTimes))
@@ -464,12 +464,12 @@ public unsafe class PluginUI : Window
                     TriadAutomater.NumberOfTimes = 1;
             }
 
-            ImGui.Checkbox("Log out after finishing", ref TriadAutomater.LogOutAfterCompletion);
+            ImGui.Checkbox(Loc.T("Log out after finishing"), ref TriadAutomater.LogOutAfterCompletion);
 
             var playSound = C.PlaySound;
 
             ImGui.Columns(2, default, false);
-            if (ImGui.Checkbox("Play sound upon completion", ref playSound))
+            if (ImGui.Checkbox(Loc.T("Play sound upon completion"), ref playSound))
             {
                 C.PlaySound = playSound;
                 C.Save();
@@ -478,7 +478,7 @@ public unsafe class PluginUI : Window
             if (playSound)
             {
                 ImGui.NextColumn();
-                ImGui.Text("Select Sound");
+                ImGui.Text(Loc.T("Select Sound"));
                 if (ImGui.BeginCombo("###SelectSound", C.SelectedSound))
                 {
                     var path = Path.Combine(Svc.PluginInterface.AssemblyLocation.Directory.FullName, "Sounds");
@@ -494,11 +494,11 @@ public unsafe class PluginUI : Window
                     ImGui.EndCombo();
                 }
 
-                if (ImGui.Button("Open Sound Folder"))
+                if (ImGui.Button(Loc.T("Open Sound Folder")))
                 {
                     Process.Start("explorer.exe", @$"{Path.Combine(Svc.PluginInterface.AssemblyLocation.Directory.FullName, "Sounds")}");
                 }
-                ImGuiComponents.HelpMarker("Drop any MP3 files into the sound folder to add your own custom sounds.");
+                ImGuiComponents.HelpMarker(Loc.T("Drop any MP3 files into the sound folder to add your own custom sounds."));
             }
             ImGui.Columns(1);
         }
@@ -508,17 +508,17 @@ public unsafe class PluginUI : Window
     {
         var enabled = CufModule.ModuleEnabled;
 
-        ImGui.TextWrapped(@"How to use: Click ""Enable Cuff Module"" then walk up to a Cuff-a-cur machine.");
+        ImGui.TextWrapped(Loc.T(@"How to use: Click ""Enable Cuff Module"" then walk up to a Cuff-a-cur machine."));
         ImGui.Separator();
 
-        if (ImGui.Checkbox("Enable Cuff Module", ref enabled))
+        if (ImGui.Checkbox(Loc.T("Enable Cuff Module"), ref enabled))
         {
             CufModule.ModuleEnabled = enabled;
             if (enabled && TriadAutomater.ModuleEnabled)
                 TriadAutomater.ModuleEnabled = false;
         }
 
-        if (ImGui.Checkbox("Play X Amount of Times", ref TriadAutomater.PlayXTimes) && TriadAutomater.NumberOfTimes <= 0)
+        if (ImGui.Checkbox(Loc.T("Play X Amount of Times"), ref TriadAutomater.PlayXTimes) && TriadAutomater.NumberOfTimes <= 0)
         {
             TriadAutomater.NumberOfTimes = 1;
         }
@@ -526,7 +526,7 @@ public unsafe class PluginUI : Window
         if (TriadAutomater.PlayXTimes)
         {
             ImGui.PushItemWidth(150f);
-            ImGui.Text("How many times:");
+            ImGui.Text(Loc.T("How many times:"));
             ImGui.SameLine();
 
             if (ImGui.InputInt("###NumberOfTimes", ref TriadAutomater.NumberOfTimes))
@@ -535,12 +535,12 @@ public unsafe class PluginUI : Window
                     TriadAutomater.NumberOfTimes = 1;
             }
 
-            ImGui.Checkbox("Log out after finishing", ref TriadAutomater.LogOutAfterCompletion);
+            ImGui.Checkbox(Loc.T("Log out after finishing"), ref TriadAutomater.LogOutAfterCompletion);
 
             var playSound = C.PlaySound;
 
             ImGui.Columns(2, default, false);
-            if (ImGui.Checkbox("Play sound upon completion", ref playSound))
+            if (ImGui.Checkbox(Loc.T("Play sound upon completion"), ref playSound))
             {
                 C.PlaySound = playSound;
                 C.Save();
@@ -549,7 +549,7 @@ public unsafe class PluginUI : Window
             if (playSound)
             {
                 ImGui.NextColumn();
-                ImGui.Text("Select Sound");
+                ImGui.Text(Loc.T("Select Sound"));
                 if (ImGui.BeginCombo("###SelectSound", C.SelectedSound))
                 {
                     var path = Path.Combine(Svc.PluginInterface.AssemblyLocation.Directory.FullName, "Sounds");
@@ -565,11 +565,11 @@ public unsafe class PluginUI : Window
                     ImGui.EndCombo();
                 }
 
-                if (ImGui.Button("Open Sound Folder"))
+                if (ImGui.Button(Loc.T("Open Sound Folder")))
                 {
                     Process.Start("explorer.exe", @$"{Path.Combine(Svc.PluginInterface.AssemblyLocation.Directory.FullName, "Sounds")}");
                 }
-                ImGuiComponents.HelpMarker("Drop any MP3 files into the sound folder to add your own custom sounds.");
+                ImGuiComponents.HelpMarker(Loc.T("Drop any MP3 files into the sound folder to add your own custom sounds."));
             }
             ImGui.Columns(1);
         }
@@ -580,11 +580,11 @@ public unsafe class PluginUI : Window
         if (GoldSaucerManager.Instance() != null && GoldSaucerManager.Instance()->CurrentGFateDirector != null)
         {
             var dir = GoldSaucerManager.Instance()->CurrentGFateDirector;
-            ImGui.Text($"GateType: {dir->GateType}");
-            ImGui.Text($"GatePositionType: {dir->GatePositionType}");
-            ImGui.Text($"Flags: {dir->Flags}");
-            ImGui.Text($"IsRunningGate: {dir->IsRunningGate()}");
-            ImGui.Text($"IsAcceptingGate: {dir->IsAcceptingGate()}");
+            ImGui.Text(Loc.F("GateType: {0}", dir->GateType));
+            ImGui.Text(Loc.F("GatePositionType: {0}", dir->GatePositionType));
+            ImGui.Text(Loc.F("Flags: {0}", dir->Flags));
+            ImGui.Text(Loc.F("IsRunningGate: {0}", dir->IsRunningGate()));
+            ImGui.Text(Loc.F("IsAcceptingGate: {0}", dir->IsAcceptingGate()));
         }
     }
 }

@@ -15,6 +15,7 @@
 ## Changes
 
 - `Saucy/OutOnALimb/LimbManager.cs`: `HandleYesno` picks its payout regex by `ClientState.ClientLanguage` and threw `ArgumentOutOfRangeException` for any other language. The Taiwan runtime reports `ClientLanguage.TraditionalChinese` (7), so the Out on a Limb double-down dialog failed on every frame it was open. Added `ClientLanguage.TraditionalChinese => @"挑戰成功後能夠獲得的金碟幣：([0-9]+)"`. The phrase is the Taiwan text of `Addon` rows 9329 and 9333 (the double-down prompt, with and without the time line), and no other Taiwan sheet row contains it. The raw macro is `[挑戰成功後能夠獲得的金碟幣：<num(lnum3)> ⇒ <num(lnum4)>]` in row 9329, so the first number is the current payout, as in the Japanese `ダブルアップ成功後の獲得MGP：… ⇒ …` that upstream's `MGP.([0-9]+)` reads. Other languages behave as upstream.
+- Traditional Chinese interface (catalog route): `Saucy/Loc.cs` (from the home repo's `scripts/zh_tw/template/Loc.cs`) is initialised in the `Saucy` constructor and disposed in `Dispose`, and `Saucy/Localization/zh-TW.json` (92 entries, from `docs/zh-TW-inventory.tsv`) is embedded through `Saucy/Saucy.csproj`. Visible literals in `Saucy/PluginUI.cs`, `Saucy/Saucy.cs` (command help and chat messages), `Saucy/OutOnALimb/LimbManager.cs` and `Saucy/OtherGames/AnyWayTheWindBlows.cs` go through `Loc.T`/`Loc.F`, which return Chinese only while Dalamud's language is `tw`. Hard-coded: the `Saucy/Saucy.json` `Punchline` and `Description`. The TriadBuddy windows under `Saucy/TripleTriad/TriadBuddy/plugin/` and their own `Localization` loader stay untranslated: `TriadBuddyPlugin.Plugin`, which creates them, is never constructed in Saucy. Game names (minigames, Gold Saucer, MGP, deck, Log Out) are the Taiwan sheet texts cited in the inventory.
 
 ## Build and package
 
@@ -42,6 +43,7 @@ Ad-hoc focused verification, 2026-11-27: a temporary Lumina probe against the Ta
 
 Pending in the Taiwan client:
 
+- Interface language: with Dalamud's language set to `tw`, the Saucy window tabs, settings, stats, the `/saucy` help text and the `[Saucy]` chat messages show Chinese, and the manifest texts show Chinese in the plugin installer; after switching Dalamud to English they show the original English.
 - Load and reload Saucy.
 - Out on a Limb: the double-down prompt is recognised and Yes or No is clicked per the configured thresholds; the hit-power chat messages (`Addon` 9710 to 9713, chat type 2105) are recognised; the `SelectString` start prompt (`Addon` 9994) is confirmed.
 - Cuff-a-Cur: the fixed `UldManager.NodeList` indices in `Saucy/CuffACur/CufModule.cs` and the start menu selection.

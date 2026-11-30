@@ -1,0 +1,1055 @@
+id	file	line	state	priority	en	terms	zh	note
+fa5f609463	Saucy/Configuration.cs	24	internal-id	-	Moogle	Moogle=莫古利#Addon:12347:0		default sound file name stored in configuration
+a5f17773a5	Saucy/CuffACur/CufModule.cs	28	preserve	-	GoldSaucerReward			
+9b6d01d993	Saucy/CuffACur/CufModule.cs	29	preserve	-	PunchingMachine			
+fcd29406d2	Saucy/CuffACur/CufModule.cs	34	preserve	-	SelectString			
+d3f241b110	Saucy/CuffACur/CufModule.cs	103	preserve	-	48 89 5C 24 ?? 48 89 74 24 ?? 57 48 83 EC 30 0F B7 FA			
+bf05ae470c	Saucy/Framework/Module.cs	74	log	-	Enabling module {0}			
+4c7e5ae16f	Saucy/Framework/Module.cs	79	log	-	Failed to enable module: {0}			
+154071a9ee	Saucy/Framework/Module.cs	90	log	-	Disabling module {0}			
+dc8c704fef	Saucy/Framework/Module.cs	95	log	-	Failed to disable module: {0}			
+b9ef788707	Saucy/Framework/Module.cs	105	log	-	[{0}] {1}			
+e36d4ae7c3	Saucy/Framework/Module.cs	106	log	-	[{0}] {1}			
+a3cf8da0cf	Saucy/Framework/Module.cs	107	log	-	[{0}] {1}			
+df09b24b52	Saucy/Framework/Module.cs	108	log	-	[{0}] {1}			
+f10542e46e	Saucy/Framework/Module.cs	109	log	-	[{0}] {1}			
+b159ab5e73	Saucy/Framework/ModuleManager.cs	27	log	-	[{0}] Failed to create instance of module type: {1}			
+11c427db45	Saucy/MiniCactpot/MiniCactpot.cs	17	preserve	-	Mini Cactpot	Mini Cactpot=仙人微彩#Addon:9260:0		Module.Name, never displayed
+ee3090fce7	Saucy/MiniCactpot/MiniCactpot.cs	23	preserve	-	LotteryDaily			
+09a508d888	Saucy/MiniCactpot/MiniCactpot.cs	30	preserve	-	CloseGame			
+8e0153d5ce	Saucy/MiniCactpot/MiniCactpot.cs	38	log	-	[{0}] Processing new state, TaskManager.IsBusy: {1}, isProcessing: {2}			
+026c03df4e	Saucy/MiniCactpot/MiniCactpot.cs	42	log	-	[{0}] Skipping state processing - isProcessing: {1}, TaskManager.IsBusy: {2}			
+29829e19d1	Saucy/MiniCactpot/MiniCactpot.cs	61	log	-	[{0}] Board state: [{1}], Revealed: {2}, Solution length: {3}, Active indexes: [{4}], Solution: [{5}]			
+de3938cd1d	Saucy/MiniCactpot/MiniCactpot.cs	61	preserve	-	, 			
+317ac3c2b3	Saucy/MiniCactpot/MiniCactpot.cs	61	preserve	-	, 			
+71452f6dce	Saucy/MiniCactpot/MiniCactpot.cs	61	preserve	-	, 			
+00b62c385a	Saucy/MiniCactpot/MiniCactpot.cs	70	log	-	Error processing game state: {0}			
+a08a3c0ea8	Saucy/MiniCactpot/MiniCactpot.cs	82	log	-	[{0}] Clicking lane at index #{1} [{2}]			
+a2a2fae7f2	Saucy/MiniCactpot/MiniCactpot.cs	82	preserve	-	, 			
+73a46699a5	Saucy/MiniCactpot/MiniCactpot.cs	91	internal-id	-	ClickLane_{0}			throttle key
+3dfc537736	Saucy/MiniCactpot/MiniCactpot.cs	93	log	-	[{0}] Executing click for lane {1}			
+7c27e4a412	Saucy/MiniCactpot/MiniCactpot.cs	97	log	-	[{0}] Skipping click for lane {1} due to throttling			
+30f86419e8	Saucy/MiniCactpot/MiniCactpot.cs	99	log	-	Click lane {0}			TaskManager task name
+f1942c9022	Saucy/MiniCactpot/MiniCactpot.cs	103	preserve	-	ConfirmLane			
+c61de5595c	Saucy/MiniCactpot/MiniCactpot.cs	106	log	-	[{0}] Skipping lane confirmation due to throttling			
+6d770c7a72	Saucy/MiniCactpot/MiniCactpot.cs	108	log	-	Confirm lane selection			TaskManager task name
+e97f2d8a3a	Saucy/MiniCactpot/MiniCactpot.cs	116	log	-	[{0}] Clicking button at index #{1} [{2}]			
+16713efa53	Saucy/MiniCactpot/MiniCactpot.cs	116	preserve	-	, 			
+99e66db8ad	Saucy/MiniCactpot/MiniCactpot.cs	122	internal-id	-	ClickButton_{0}			throttle key
+1809de711a	Saucy/MiniCactpot/MiniCactpot.cs	124	log	-	[{0}] Executing click for button #{1}			
+921cdfc931	Saucy/MiniCactpot/MiniCactpot.cs	128	log	-	[{0}] Skipping click for button #{1} due to throttling			
+3ac3ec5762	Saucy/MiniCactpot/MiniCactpot.cs	130	log	-	Click button {0}			TaskManager task name
+773c2ddb88	Saucy/MiniCactpot/MiniCactpot.cs	141	log	-	[{0}] Clicking {1}			
+15ac7a0390	Saucy/MiniCactpot/MiniCactpot.cs	141	log	-	close			
+9435821b28	Saucy/MiniCactpot/MiniCactpot.cs	141	log	-	confirm			
+82276a2311	Saucy/MiniCactpot/MiniCactpot.cs	150	preserve	-	ClickConfirm			
+c59c55dc52	Saucy/MiniCactpot/MiniCactpot.cs	152	log	-	[{0}] Executing {1} click			
+4ceeb18b3b	Saucy/MiniCactpot/MiniCactpot.cs	152	log	-	close			
+efa5357acc	Saucy/MiniCactpot/MiniCactpot.cs	152	log	-	confirm			
+7da5a2c4e5	Saucy/MiniCactpot/MiniCactpot.cs	156	log	-	[{0}] Skipping {1} click due to throttling			
+3e68f3cd5a	Saucy/MiniCactpot/MiniCactpot.cs	156	log	-	close			
+8398af5d1e	Saucy/MiniCactpot/MiniCactpot.cs	156	log	-	confirm			
+5eae3c92fa	Saucy/MiniCactpot/MiniCactpot.cs	158	log	-	Click {0}			TaskManager task name
+79bd8f6286	Saucy/MiniCactpot/MiniCactpot.cs	158	log	-	close			TaskManager task name
+97f04a7396	Saucy/MiniCactpot/MiniCactpot.cs	158	log	-	confirm			TaskManager task name
+b0df0733a2	Saucy/MiniCactpot/MiniCactpot.cs	174	log	-	{0}			
+9b636a83cc	Saucy/MiniCactpot/MiniCactpot.cs	174	log	-	Must be between 0 and 8 (inclusive)			
+62f1d8ea71	Saucy/MiniCactpot/Solver.cs	28	preserve	-	100000000			
+773c8ad700	Saucy/MiniCactpot/Solver.cs	29	preserve	-	200000000			
+cb89d5b296	Saucy/MiniCactpot/Solver.cs	30	preserve	-	300000000			
+8587f9c0ef	Saucy/MiniCactpot/Solver.cs	31	preserve	-	400000000			
+9dbe8872d1	Saucy/MiniCactpot/Solver.cs	32	preserve	-	500000000			
+066ebd6add	Saucy/MiniCactpot/Solver.cs	33	preserve	-	600000000			
+9657665e24	Saucy/MiniCactpot/Solver.cs	34	preserve	-	700000000			
+0cda779aec	Saucy/MiniCactpot/Solver.cs	35	preserve	-	800000000			
+779a502288	Saucy/MiniCactpot/Solver.cs	36	preserve	-	900000000			
+2eaf29b209	Saucy/MiniCactpot/Solver.cs	37	preserve	-	010000000			
+13bb662469	Saucy/MiniCactpot/Solver.cs	38	preserve	-	020000000			
+a128e5f0bb	Saucy/MiniCactpot/Solver.cs	39	preserve	-	030000000			
+a1e26c6698	Saucy/MiniCactpot/Solver.cs	40	preserve	-	040000000			
+8285dc2554	Saucy/MiniCactpot/Solver.cs	41	preserve	-	050000000			
+9cc7d40d83	Saucy/MiniCactpot/Solver.cs	42	preserve	-	060000000			
+8c1ebf1801	Saucy/MiniCactpot/Solver.cs	43	preserve	-	070000000			
+2dc3bf136f	Saucy/MiniCactpot/Solver.cs	44	preserve	-	080000000			
+2c6af162d4	Saucy/MiniCactpot/Solver.cs	45	preserve	-	090000000			
+5ce4ec0dc7	Saucy/MiniCactpot/Solver.cs	46	preserve	-	001000000			
+de83023200	Saucy/MiniCactpot/Solver.cs	47	preserve	-	002000000			
+e1acbb7ec2	Saucy/MiniCactpot/Solver.cs	48	preserve	-	003000000			
+352b244945	Saucy/MiniCactpot/Solver.cs	49	preserve	-	004000000			
+00aa787c66	Saucy/MiniCactpot/Solver.cs	50	preserve	-	005000000			
+baa75152d9	Saucy/MiniCactpot/Solver.cs	51	preserve	-	006000000			
+d9c53705fe	Saucy/MiniCactpot/Solver.cs	52	preserve	-	007000000			
+86ca76fd24	Saucy/MiniCactpot/Solver.cs	53	preserve	-	008000000			
+3b961269f4	Saucy/MiniCactpot/Solver.cs	54	preserve	-	009000000			
+36c9688dcb	Saucy/MiniCactpot/Solver.cs	55	preserve	-	000100000			
+10eefe9dbd	Saucy/MiniCactpot/Solver.cs	56	preserve	-	000200000			
+304e66409f	Saucy/MiniCactpot/Solver.cs	57	preserve	-	000300000			
+77500d3569	Saucy/MiniCactpot/Solver.cs	58	preserve	-	000400000			
+af07bcf181	Saucy/MiniCactpot/Solver.cs	59	preserve	-	000500000			
+7047f966ce	Saucy/MiniCactpot/Solver.cs	60	preserve	-	000600000			
+97c2c40c42	Saucy/MiniCactpot/Solver.cs	61	preserve	-	000700000			
+600be6dee9	Saucy/MiniCactpot/Solver.cs	62	preserve	-	000800000			
+8d1aa406a7	Saucy/MiniCactpot/Solver.cs	63	preserve	-	000900000			
+a3dda2fcf3	Saucy/MiniCactpot/Solver.cs	64	preserve	-	000010000			
+6b2b7f07c3	Saucy/MiniCactpot/Solver.cs	65	preserve	-	000020000			
+6a42b02e1a	Saucy/MiniCactpot/Solver.cs	66	preserve	-	000030000			
+bbb8e81368	Saucy/MiniCactpot/Solver.cs	67	preserve	-	000040000			
+1fa2087ece	Saucy/MiniCactpot/Solver.cs	68	preserve	-	000050000			
+18aad876f9	Saucy/MiniCactpot/Solver.cs	69	preserve	-	000060000			
+8fbe6f6b76	Saucy/MiniCactpot/Solver.cs	70	preserve	-	000070000			
+5648c06485	Saucy/MiniCactpot/Solver.cs	71	preserve	-	000080000			
+894c7f0404	Saucy/MiniCactpot/Solver.cs	72	preserve	-	000090000			
+3a983bd7ab	Saucy/MiniCactpot/Solver.cs	73	preserve	-	000001000			
+af881f8601	Saucy/MiniCactpot/Solver.cs	74	preserve	-	000002000			
+4a50e7c45e	Saucy/MiniCactpot/Solver.cs	75	preserve	-	000003000			
+0ccd3253b6	Saucy/MiniCactpot/Solver.cs	76	preserve	-	000004000			
+3902ad4b49	Saucy/MiniCactpot/Solver.cs	77	preserve	-	000005000			
+3753d9dfa2	Saucy/MiniCactpot/Solver.cs	78	preserve	-	000006000			
+9cc729b750	Saucy/MiniCactpot/Solver.cs	79	preserve	-	000007000			
+af88624bd3	Saucy/MiniCactpot/Solver.cs	80	preserve	-	000008000			
+c19835c91b	Saucy/MiniCactpot/Solver.cs	81	preserve	-	000009000			
+49e5f4dc93	Saucy/MiniCactpot/Solver.cs	82	preserve	-	000000100			
+01b56addfa	Saucy/MiniCactpot/Solver.cs	83	preserve	-	000000200			
+b7ca74acda	Saucy/MiniCactpot/Solver.cs	84	preserve	-	000000300			
+ea6b588a3c	Saucy/MiniCactpot/Solver.cs	85	preserve	-	000000400			
+20d877769c	Saucy/MiniCactpot/Solver.cs	86	preserve	-	000000500			
+fb4191775b	Saucy/MiniCactpot/Solver.cs	87	preserve	-	000000600			
+4f2386a81b	Saucy/MiniCactpot/Solver.cs	88	preserve	-	000000700			
+9135c4bbcc	Saucy/MiniCactpot/Solver.cs	89	preserve	-	000000800			
+fa57afd1e5	Saucy/MiniCactpot/Solver.cs	90	preserve	-	000000900			
+66fc725352	Saucy/MiniCactpot/Solver.cs	91	preserve	-	000000010			
+f368adb658	Saucy/MiniCactpot/Solver.cs	92	preserve	-	000000020			
+93d571688c	Saucy/MiniCactpot/Solver.cs	93	preserve	-	000000030			
+8cf3ec1138	Saucy/MiniCactpot/Solver.cs	94	preserve	-	000000040			
+10b148f5af	Saucy/MiniCactpot/Solver.cs	95	preserve	-	000000050			
+b5de163dc5	Saucy/MiniCactpot/Solver.cs	96	preserve	-	000000060			
+6da7f8f69a	Saucy/MiniCactpot/Solver.cs	97	preserve	-	000000070			
+e45efe2f26	Saucy/MiniCactpot/Solver.cs	98	preserve	-	000000080			
+36b584447f	Saucy/MiniCactpot/Solver.cs	99	preserve	-	000000090			
+cb22f3f4c4	Saucy/MiniCactpot/Solver.cs	100	preserve	-	000000001			
+aaa7482ba9	Saucy/MiniCactpot/Solver.cs	101	preserve	-	000000002			
+02cf485bfb	Saucy/MiniCactpot/Solver.cs	102	preserve	-	000000003			
+2525aace56	Saucy/MiniCactpot/Solver.cs	103	preserve	-	000000004			
+96bcc7cb1b	Saucy/MiniCactpot/Solver.cs	104	preserve	-	000000005			
+ae8aa25dde	Saucy/MiniCactpot/Solver.cs	105	preserve	-	000000006			
+6884dd9aa7	Saucy/MiniCactpot/Solver.cs	106	preserve	-	000000007			
+b3e83794d5	Saucy/MiniCactpot/Solver.cs	107	preserve	-	000000008			
+a53ee37303	Saucy/MiniCactpot/Solver.cs	108	preserve	-	000000009			
+c9705d389d	Saucy/MiniCactpot/Solver.cs	137	preserve	-				
+560dc186aa	Saucy/MiniCactpot/Solver.cs	147	log	-	Expected value: {0} MGP			
+9e8a26d481	Saucy/OtherGames/AnyWayTheWindBlows.cs	13	preserve	-	Any Way the Wind Blows	Any Way the Wind Blows=暴風倖存者#Addon:9985:0		Module.Name, never displayed
+a6da7cc45d	Saucy/OtherGames/AnyWayTheWindBlows.cs	46	internal-id	-	Pointer			ImGui window name of a title-less overlay
+ff4f4b376d	Saucy/OtherGames/AnyWayTheWindBlows.cs	52	internal-id	-	GuideText			
+12775be454	Saucy/OtherGames/AnyWayTheWindBlows.cs	56	translate	P1	move left		向左移動	
+081aa05702	Saucy/OtherGames/AnyWayTheWindBlows.cs	57	translate	P1	move right		向右移動	
+f13167ae07	Saucy/OtherGames/AnyWayTheWindBlows.cs	58	translate	P1	move down	!Move Down=下移#Addon:1779:0;!Move Down=圖層下移#Addon:14082:0	向下移動	
+b52d21a638	Saucy/OtherGames/AnyWayTheWindBlows.cs	59	translate	P1	move up	!Move Up=上移#Addon:1778:0;!Move Up=圖層上移#Addon:14081:0	向上移動	
+1924c043b6	Saucy/OtherGames/SliceIsRight.cs	16	preserve	-	Slice is Right			Module.Name, never displayed
+5ed8334245	Saucy/OtherGames/SliceIsRight.cs	146	internal-id	-	sliceWindowI			
+136585e783	Saucy/OtherGames/SliceIsRight.cs	149	preserve	-	sliceWindow			
+ee2994801a	Saucy/OutOnALimb/ECEmbedded/AtkReader.cs	46	log	-	Value {0} from Addon {1} was requested as uint but it was {2}			
+ec0f1811fa	Saucy/OutOnALimb/ECEmbedded/AtkReader.cs	59	log	-	Value {0} from Addon {1} was requested as int but it was {2}			
+92004a85ae	Saucy/OutOnALimb/ECEmbedded/AtkReader.cs	72	log	-	Value {0} from Addon {1} was requested as bool but it was {2}			
+6151cf10d6	Saucy/OutOnALimb/ECEmbedded/AtkReader.cs	85	log	-	Value {0} from Addon {1} was requested as SeString but it was {2}			
+bf1936b9e8	Saucy/OutOnALimb/ECEmbedded/AtkReader.cs	98	log	-	Value {0} from Addon {1} was requested as String but it was {2}			
+6209bfda50	Saucy/OutOnALimb/Extensions.cs	4	parser	-	 			
+3c96e263d1	Saucy/OutOnALimb/Extensions.cs	4	parser	-				
+070a48a4cc	Saucy/OutOnALimb/LimbManager.cs	43	preserve	-	TidyChat			
+bb661d318b	Saucy/OutOnALimb/LimbManager.cs	71	preserve	-	InteractPause			
+51d8f30c2d	Saucy/OutOnALimb/LimbManager.cs	73	preserve	-	InteractPause			
+bdf21ec953	Saucy/OutOnALimb/LimbManager.cs	83	preserve	-	TargetAndInteract			
+6e3602f940	Saucy/OutOnALimb/LimbManager.cs	88	preserve	-	TargetAndInteract			
+c45f33933b	Saucy/OutOnALimb/LimbManager.cs	116	log	-	{0}/{1}			
+00aa9953d7	Saucy/OutOnALimb/LimbManager.cs	143	preserve	-	MiniGameBotanist			
+5ebcab1aef	Saucy/OutOnALimb/LimbManager.cs	157	preserve	-	MiniGameAimg			
+d188e9ebcf	Saucy/OutOnALimb/LimbManager.cs	163	preserve	-	ClickAimgGameButton			
+e3d63d26a7	Saucy/OutOnALimb/LimbManager.cs	176	preserve	-	MiniGameBotanist			
+49fde18be5	Saucy/OutOnALimb/LimbManager.cs	182	preserve	-	ClickBtnGameButton			
+0404ae78de	Saucy/OutOnALimb/LimbManager.cs	204	preserve	-	MiniGameAimg			
+7047f4ad15	Saucy/OutOnALimb/LimbManager.cs	206	preserve	-	SelectString			
+55cc495f96	Saucy/OutOnALimb/LimbManager.cs	211	preserve	-	ConfirmPlay			
+bf05b6ff2e	Saucy/OutOnALimb/LimbManager.cs	229	preserve	-	MiniGameBotanist			
+8e963e9eae	Saucy/OutOnALimb/LimbManager.cs	241	log	-	Out on a limb - GAME RESET			
+b1bace7307	Saucy/OutOnALimb/LimbManager.cs	244	log	-	Out on a limb - turn start event			
+04f5cf4cb0	Saucy/OutOnALimb/LimbManager.cs	272	log	-	Out on a limb - turn finish event			
+9a0118e3f3	Saucy/OutOnALimb/LimbManager.cs	287	preserve	-	MiniGameBotanist			
+c25ccefe57	Saucy/OutOnALimb/LimbManager.cs	290	preserve	-	SelectYesno			
+28ffada37f	Saucy/OutOnALimb/LimbManager.cs	295	parser	-	Current payout: ([0-9]+)			
+c1c59e86a9	Saucy/OutOnALimb/LimbManager.cs	296	parser	-	Gain de PGS en cas de réussite : ([0-9]+)			
+dce46b67b9	Saucy/OutOnALimb/LimbManager.cs	297	parser	-	Momentaner Gewinn: ([0-9]+)			
+3f390a6a1f	Saucy/OutOnALimb/LimbManager.cs	298	parser	-	MGP.([0-9]+)			
+5701efd06b	Saucy/OutOnALimb/LimbManager.cs	299	parser	-	挑戰成功後能夠獲得的金碟幣：([0-9]+)			
+12a760bf76	Saucy/OutOnALimb/LimbManager.cs	307	internal-id	-	Yesno			folder, file or addon name
+eedbc8d711	Saucy/OutOnALimb/LimbManager.cs	315	internal-id	-	Yesno			folder, file or addon name
+1eaef3ebb6	Saucy/OutOnALimb/LimbManager.cs	319	internal-id	-	Yesno			folder, file or addon name
+1b952c6012	Saucy/OutOnALimb/LimbManager.cs	326	internal-id	-	Yesno			folder, file or addon name
+d1c89093c7	Saucy/OutOnALimb/LimbManager.cs	330	internal-id	-	Yesno			folder, file or addon name
+3774165f3d	Saucy/OutOnALimb/LimbManager.cs	391	log	-	Returning starting point {0}->{1}			
+1ef866cf8b	Saucy/OutOnALimb/LimbManager.cs	399	log	-	No more results			
+3bab9e823f	Saucy/OutOnALimb/LimbManager.cs	403	log	-	Returning random unobserved point {0}			
+2481c3500e	Saucy/OutOnALimb/LimbManager.cs	420	preserve	-	MiniGameBotanist			
+47957a4385	Saucy/OutOnALimb/LimbManager.cs	436	log	-	{0}			
+f34c40e64f	Saucy/OutOnALimb/LimbManager.cs	454	translate	P1	How to use: enable module, walk up to the Out on a Limb machine in Gold Saucer, input number of games you want to play to play automatically or access the machine manually to play one game.	Out on a Limb=孤樹無援#Addon:9994:0;Gold Saucer=金碟遊樂園#Addon:8612:0;Out on a Limb machine=孤樹無援#Item:30425:0	使用方式：啟用模組，走到金碟遊樂園的孤樹無援機台前，輸入想遊玩的局數即可自動遊玩，或手動使用機台遊玩一局。	
+4591924228	Saucy/OutOnALimb/LimbManager.cs	456	translate	P1	"Tidychat Warning: Please ensure you do not have ""You sense something..."" messages (Advanced -> System messages) hidden or this will not work"	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;!Advanced=高級#Addon:12387:0;!System Messages=系統資訊#Addon:1913:0;You sense something close.=感覺接觸到了什麼東西。#Addon:9711:0	Tidychat 警告：請確認沒有隱藏「感覺接觸到了什麼東西。」等訊息（Advanced -> System messages），否則此功能將無法運作	Advanced -> System messages are TidyChat's own English settings, kept in English
+8cb04bc1b0	Saucy/OutOnALimb/LimbManager.cs	458	translate	P1	Enable		啟用	
+9da904f0d3	Saucy/OutOnALimb/LimbManager.cs	460	translate	P1	Games to play		遊玩局數	
+22a35a7013	Saucy/OutOnALimb/LimbManager.cs	462	translate	P1	Max		最大值	
+7d9ca3017f	Saucy/OutOnALimb/LimbManager.cs	463	translate	P1	Stop at next double down	!Double Down=倍攻#Action:25760:0;Double Down!=翻倍的機會！#Addon:9325:0	在下次出現「翻倍的機會！」時停止	
+f8c9f10df5	Saucy/OutOnALimb/LimbManager.cs	467	translate	P1	Difficulty	Difficulty=難度#Addon:1431:0	難度	
+221a81232d	Saucy/OutOnALimb/LimbManager.cs	469	translate	P1	Tolerance		容許值	
+701190f48b	Saucy/OutOnALimb/LimbManager.cs	471	translate	P1	Default		預設	
+e7b09adde9	Saucy/OutOnALimb/LimbManager.cs	475	translate	P1	Required framerate: {0}\nYour framerate: {1}		所需幀率：{0}\n您的幀率：{1}	
+6773822954	Saucy/OutOnALimb/LimbManager.cs	476	translate	P1	Reducing tolerance or difficulty will reduce required framerate.		降低容許值或難度會降低所需幀率。	
+9608250b2d	Saucy/OutOnALimb/LimbManager.cs	478	translate	P1	Step		步進	
+27b797b39e	Saucy/OutOnALimb/LimbManager.cs	480	translate	P1	Default		預設	
+ec1268ecf1	Saucy/OutOnALimb/LimbManager.cs	482	translate	P1	Stop at remaining time with big win		大獎時於剩餘時間停止	
+cf9579ddd6	Saucy/OutOnALimb/LimbManager.cs	484	translate	P1	Stop at remaining time with little win		小獎時於剩餘時間停止	
+2a619ecc48	Saucy/OutOnALimb/LimbManager.cs	504	preserve	-	MiniGameAimg			
+05650c4fd1	Saucy/OutOnALimb/LimbManager.cs	510	translate	P2	Yes		是	
+220bcd4358	Saucy/OutOnALimb/LimbManager.cs	511	translate	P2	Reference: {0}		參考：{0}	
+1ba532f52c	Saucy/OutOnALimb/LimbManager.cs	512	translate	P2	Cursor: {0}		游標：{0}	
+24e7f4f0ae	Saucy/OutOnALimb/LimbManager.cs	516	preserve	-	MiniGameBotanist			
+44f8dce036	Saucy/OutOnALimb/LimbManager.cs	521	translate	P2	Cursor: {0}		游標：{0}	
+bce9551b98	Saucy/OutOnALimb/LimbManager.cs	522	translate	P2	Only request		僅請求	
+1c3186e93a	Saucy/OutOnALimb/LimbManager.cs	524	translate	P2	Request input		請求輸入	
+3ed5744773	Saucy/OutOnALimb/LimbManager.cs	526	translate	P2	Request		請求	
+5671ac937a	Saucy/OutOnALimb/LimbManager.cs	528	translate	P2	Reset		重設	
+622364252d	Saucy/OutOnALimb/LimbManager.cs	529	translate	P2	Button enabled: {0}		按鈕已啟用：{0}	
+d0c34a4785	Saucy/OutOnALimb/LimbManager.cs	530	translate	P2	Seconds remaining: {0}		剩餘秒數：{0}	
+ab7c559939	Saucy/OutOnALimb/LimbManager.cs	531	translate	P2	Click		點擊	
+c96dbd0a5e	Saucy/OutOnALimb/LimbManager.cs	538	translate	P2	Next: {0}, MinIndex: {1}, rec={2}		下一個：{0}，MinIndex：{1}，rec={2}	
+5f07a4ffef	Saucy/OutOnALimb/LimbManager.cs	539	translate	P2	Starting points:\n{0}		起始點：\n{0}	
+45d4a3086a	Saucy/OutOnALimb/LimbManager.cs	539	preserve	-	, 			
+5eec8f68c1	Saucy/OutOnALimb/LimbManager.cs	540	translate	P2	Results:\n{0}		結果：\n{0}	
+851aefae6b	Saucy/OutOnALimb/LimbManager.cs	540	preserve	-	{0}={1}			
+59605a0c39	Saucy/OutOnALimb/LimbManager.cs	540	preserve	-	\n			
+6098734a08	Saucy/OutOnALimb/ReaderMiniGameBotanist.cs	21	preserve	-	:			
+caacf88acc	Saucy/PluginUI.cs	25	preserve	-	Saucy			
+8fbdf7b201	Saucy/PluginUI.cs	48	internal-id	-				
+6ba1a421cf	Saucy/PluginUI.cs	49	translate	P1	Cuff-a-Cur	Cuff-a-Cur=重擊伽美什#Addon:9988:0	重擊伽美什	
+012105bc0b	Saucy/PluginUI.cs	50	translate	P1	Triple Triad	Triple Triad=九宮幻卡#Addon:9529:0	九宮幻卡	
+0871e0d842	Saucy/PluginUI.cs	51	translate	P1	Out on a Limb	Out on a Limb=孤樹無援#Addon:9994:0	孤樹無援	
+a294c4a8de	Saucy/PluginUI.cs	53	internal-id	-	Out on a Limb			
+e59b74a6f2	Saucy/PluginUI.cs	54	translate	P1	Main		主要	
+807acd14a2	Saucy/PluginUI.cs	55	translate	P1	Debug		偵錯	
+96444e9427	Saucy/PluginUI.cs	57	translate	P1	Other Games		其他遊戲	
+7551bb33de	Saucy/PluginUI.cs	58	translate	P1	Stats		統計	
+34b4c2e459	Saucy/PluginUI.cs	59	translate	P1	About		關於	
+ba23397f03	Saucy/PluginUI.cs	59	preserve	-	Saucy			
+efa9d377a9	Saucy/PluginUI.cs	61	translate	P1	Debug		偵錯	
+7130966025	Saucy/PluginUI.cs	70	translate	P1	Enable Slice is Right Module	The Slice Is Right=必中一閃快刀斬魔#Addon:9996:0	啟用必中一閃快刀斬魔模組	
+5d60f40817	Saucy/PluginUI.cs	78	translate	P1	Enable Auto Mini-Cactpot	Mini Cactpot=仙人微彩#Addon:9260:0	啟用自動仙人微彩	
+8af919709a	Saucy/PluginUI.cs	86	translate	P1	Enable Any Way the Wind Blows Module	Any Way the Wind Blows=暴風倖存者#Addon:9985:0	啟用暴風倖存者模組	
+75f6486e62	Saucy/PluginUI.cs	97	internal-id	-	Stats			
+b9fb630ca7	Saucy/PluginUI.cs	99	translate	P1	Lifetime		累計	
+98848285a1	Saucy/PluginUI.cs	111	translate	P1	Session		本次	
+6c80f26185	Saucy/PluginUI.cs	125	internal-id	-	Games			
+9f0983856f	Saucy/PluginUI.cs	127	translate	P1	Cuff-a-Cur	Cuff-a-Cur=重擊伽美什#Addon:9988:0	重擊伽美什	
+ebf6dba2da	Saucy/PluginUI.cs	133	translate	P1	Triple Triad	Triple Triad=九宮幻卡#Addon:9529:0	九宮幻卡	
+371acd502d	Saucy/PluginUI.cs	139	translate	P1	Out on a Limb	Out on a Limb=孤樹無援#Addon:9994:0	孤樹無援	
+92e8c82bc9	Saucy/PluginUI.cs	149	translate	P1	RESET STATS (Hold Ctrl)	Hold=按住#Addon:7793:0	重設統計（按住 Ctrl）	
+5f97699b1a	Saucy/PluginUI.cs	154	internal-id	-	Limb Stats			
+0760758665	Saucy/PluginUI.cs	157	translate	P1	Out on a Limb	Out on a Limb=孤樹無援#Addon:9994:0	孤樹無援	
+9ed9592527	Saucy/PluginUI.cs	162	translate	P1	Games Played		遊玩局數	
+54e2a1df36	Saucy/PluginUI.cs	164	translate	P1	MGP Won	MGP=獲得金碟幣#Addon:9267:0	獲得金碟幣	
+474700b21e	Saucy/PluginUI.cs	166	preserve	-	{0:N0}			
+5f65c259d4	Saucy/PluginUI.cs	168	preserve	-	{0:N0}			
+c55e7a9f5b	Saucy/PluginUI.cs	175	internal-id	-	Cuff Stats			
+85292d4088	Saucy/PluginUI.cs	178	translate	P1	Cuff-a-cur	Cuff-a-Cur=重擊伽美什#Addon:9988:0	重擊伽美什	
+91a7c59ea9	Saucy/PluginUI.cs	183	translate	P1	Games Played		遊玩局數	
+45ef60800a	Saucy/PluginUI.cs	187	preserve	-	{0:N0}			
+2cbbb0cddb	Saucy/PluginUI.cs	191	translate	P1	BRUISING!		痛擊！	glossary: Bruising=痛擊 (Cuff-a-Cur hit grade; not in the 7.31 sheets)
+a02e9e386e	Saucy/PluginUI.cs	193	translate	P1	PUNISHING!!		懲戒！！	glossary: Punishing=懲戒 (Cuff-a-Cur hit grade; not in the 7.31 sheets)
+f156caf97d	Saucy/PluginUI.cs	195	translate	P1	BRUTAL!!!!		殘暴！！！！	glossary: Brutal=殘暴 (Cuff-a-Cur hit grade; not in the 7.31 sheets)
+9bb2da93e7	Saucy/PluginUI.cs	197	preserve	-	{0:N0}			
+910dbdc55a	Saucy/PluginUI.cs	199	preserve	-	{0:N0}			
+12d4937098	Saucy/PluginUI.cs	201	preserve	-	{0:N0}			
+bc34c3c349	Saucy/PluginUI.cs	204	translate	P1	MGP Won	MGP=獲得金碟幣#Addon:9267:0	獲得金碟幣	
+904ae97453	Saucy/PluginUI.cs	208	preserve	-	{0:N0}			
+62e31eb990	Saucy/PluginUI.cs	215	internal-id	-	TT Stats			
+b015484181	Saucy/PluginUI.cs	218	translate	P1	Triple Triad	Triple Triad=九宮幻卡#Addon:9529:0	九宮幻卡	
+3a99ecce77	Saucy/PluginUI.cs	223	translate	P1	Games Played		遊玩局數	
+bb35e3f563	Saucy/PluginUI.cs	227	preserve	-	{0:N0}			
+f0f1ffc39a	Saucy/PluginUI.cs	231	translate	P1	Wins	Wins=勝利數#Addon:9228:0	勝利數	
+52e8b6bdb5	Saucy/PluginUI.cs	233	translate	P1	Losses	You Lose...=敗北#Addon:9191:0	敗北數	
+8c54948fe5	Saucy/PluginUI.cs	235	translate	P1	Draws	Draw=平局#Addon:9192:0	平局數	
+aed1dc58c6	Saucy/PluginUI.cs	237	preserve	-	{0:N0}			
+e0f70cb7c5	Saucy/PluginUI.cs	239	preserve	-	{0:N0}			
+07057d7747	Saucy/PluginUI.cs	241	preserve	-	{0:N0}			
+83c61981d0	Saucy/PluginUI.cs	243	translate	P1	Win Rate		勝率	
+0c87b08b80	Saucy/PluginUI.cs	245	translate	P1	Cards Won	Card List=幻卡#Addon:9339:0	贏得的幻卡	
+7ffa9abbb5	Saucy/PluginUI.cs	249	translate	P1	Most Played NPC	NPC=NPC#glossary	最常對戰的 NPC	
+4449b9e8c9	Saucy/PluginUI.cs	259	preserve	-	{0}%			
+1e5dcc9245	Saucy/PluginUI.cs	263	preserve	-				
+0f937e6302	Saucy/PluginUI.cs	266	preserve	-	{0:N0}			
+1aaf315ef0	Saucy/PluginUI.cs	271	preserve	-	{0}			
+47d307967d	Saucy/PluginUI.cs	272	translate	P1	{0:N0} times		{0:N0} 次	
+37af009aab	Saucy/PluginUI.cs	279	translate	P1	MGP Won	MGP=獲得金碟幣#Addon:9267:0	獲得金碟幣	
+8e55f58264	Saucy/PluginUI.cs	281	translate	P1	Total Card Drop Value	!Card=幻卡名稱#Addon:9512:0;Card List=幻卡#Addon:9339:0	掉落幻卡總價值	
+f805d26f42	Saucy/PluginUI.cs	285	translate	P1	Most Won Card	!Card=幻卡名稱#Addon:9512:0;Card List=幻卡#Addon:9339:0	最常贏得的幻卡	
+0d01bb5dcd	Saucy/PluginUI.cs	288	translate	P1	{0:N0} MGP	MGP=金碟幣#Addon:9361:0	{0:N0} 金碟幣	
+00be8ae653	Saucy/PluginUI.cs	290	translate	P1	{0:N0} MGP	MGP=金碟幣#Addon:9361:0	{0:N0} 金碟幣	
+905503c0e6	Saucy/PluginUI.cs	294	preserve	-	{0}			
+4de57a60a6	Saucy/PluginUI.cs	298	translate	P1	{0:N0} times		{0:N0} 次	
+1006953740	Saucy/PluginUI.cs	318	translate	P1	"How to use: Challenge an NPC you wish to play cards with. Once you have initiated the challenge, click ""Enable Triad Module""."	!Challenge=競速挑戰#Addon:9148:0;Challenge=挑戰#Addon:9182:0;!Challenge=申請#Addon:9543:0;NPC=NPC#glossary	使用方式：向想要對戰幻卡的 NPC 發起挑戰。發起挑戰後，點擊「啟用九宮幻卡模組」。	
+cfc9421cfb	Saucy/PluginUI.cs	321	translate	P1	Enable Triad Module	Triad=九宮幻卡#Addon:9529:0	啟用九宮幻卡模組	
+aa1daf6ad9	Saucy/PluginUI.cs	331	translate	P1	Open Saucy When Challenging an NPC	NPC=NPC#glossary;Challenge=挑戰#Addon:9182:0	向 NPC 發起挑戰時自動開啟 Saucy	
+4fe57140ee	Saucy/PluginUI.cs	342	translate	P1	Automatically choose your deck with the best win chance	Deck=卡組#Addon:9208:0	自動選擇勝率最高的卡組	
+07fa29bbdc	Saucy/PluginUI.cs	354	preserve	-				
+4588e93dfe	Saucy/PluginUI.cs	361	translate	P1	Select Deck	Deck Selection=選擇卡組#Addon:9208:0	選擇卡組	
+36d7c6b682	Saucy/PluginUI.cs	363	preserve	-				
+4a8499d0cc	Saucy/PluginUI.cs	386	translate	P1	Please initiate a challenge with an NPC to populate your deck list.	NPC=NPC#glossary;Deck=卡組#Addon:9208:0	請先向 NPC 發起挑戰以載入你的卡組清單。	
+4045039726	Saucy/PluginUI.cs	389	translate	P1	Play X Amount of Times		遊玩 X 次	
+25e8968107	Saucy/PluginUI.cs	396	translate	P1	Play Until Any Cards Drop	Card List=幻卡#Addon:9339:0	持續遊玩直到掉落任何幻卡	
+763b7a390d	Saucy/PluginUI.cs	412	translate	P1	Play Until All Cards Drop from NPC at Least X Times {0}	NPC=NPC#glossary;Card List=幻卡#Addon:9339:0	持續遊玩直到該 NPC 的所有幻卡各至少掉落 X 次 {0}	
+a61185b874	Saucy/PluginUI.cs	412	preserve	-				
+328cc502cc	Saucy/PluginUI.cs	412	preserve	-	({0})			
+7a592d3e0f	Saucy/PluginUI.cs	425	translate	P1	Only Unobtained Cards	!Unobtained=僅顯示未學會#Addon:14720:0;Card List=幻卡#Addon:9339:0	僅限未取得的幻卡	
+b35bfdee8d	Saucy/PluginUI.cs	442	preserve	-	- {0} {1}/{2}			
+a75659a579	Saucy/PluginUI.cs	449	translate	P1	"You already have all cards from this NPC. This feature will not work until you untick ""Only Unobtained Cards"" or choose a different NPC."	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;NPC=NPC#glossary;!Unobtained=僅顯示未學會#Addon:14720:0;Card List=幻卡#Addon:9339:0	你已擁有這個 NPC 的所有幻卡。在取消勾選「僅限未取得的幻卡」或選擇其他 NPC 之前，此功能將無法運作。	
+c34ae5bb02	Saucy/PluginUI.cs	458	translate	P1	How many times:		次數：	
+02e2563bbb	Saucy/PluginUI.cs	461	internal-id	-				
+f4f9ced6fa	Saucy/PluginUI.cs	467	translate	P1	Log out after finishing	Log Out=返回標題畫面#MainCommand:23:5	完成後返回標題畫面	
+2748e749e8	Saucy/PluginUI.cs	472	translate	P1	Play sound upon completion		完成時播放音效	
+ec878fa0b4	Saucy/PluginUI.cs	481	translate	P1	Select Sound		選擇音效	
+35fc9301dd	Saucy/PluginUI.cs	482	internal-id	-				
+bc82258a9e	Saucy/PluginUI.cs	484	internal-id	-	Sounds			folder, file or addon name
+73d643be44	Saucy/PluginUI.cs	487	preserve	-	{0}			
+e9f7311ab7	Saucy/PluginUI.cs	497	translate	P1	Open Sound Folder		開啟音效資料夾	
+917fbed7a5	Saucy/PluginUI.cs	499	preserve	-	explorer.exe			
+6ab714fa2a	Saucy/PluginUI.cs	499	preserve	-	{0}			
+511bfc7573	Saucy/PluginUI.cs	499	internal-id	-	Sounds			folder, file or addon name
+8583a31a3b	Saucy/PluginUI.cs	501	translate	P1	Drop any MP3 files into the sound folder to add your own custom sounds.		將任何 MP3 檔案放入音效資料夾，即可加入自訂音效。	
+2917140eae	Saucy/PluginUI.cs	511	translate	P1	"How to use: Click ""Enable Cuff Module"" then walk up to a Cuff-a-cur machine."	Cuff-a-Cur=重擊伽美什#Addon:9988:0;Cuff-a-Cur machine=重擊伽美什#Item:22578:0	使用方式：點擊「啟用重擊伽美什模組」，然後走到重擊伽美什機台前。	
+131f14e844	Saucy/PluginUI.cs	514	translate	P1	Enable Cuff Module	Cuff=重擊伽美什#Addon:9988:0	啟用重擊伽美什模組	
+fe5846dc2b	Saucy/PluginUI.cs	521	translate	P1	Play X Amount of Times		遊玩 X 次	
+59e9b59b61	Saucy/PluginUI.cs	529	translate	P1	How many times:		次數：	
+e2479b28bb	Saucy/PluginUI.cs	532	internal-id	-				
+7f3c046130	Saucy/PluginUI.cs	538	translate	P1	Log out after finishing	Log Out=返回標題畫面#MainCommand:23:5	完成後返回標題畫面	
+ce7811ffc2	Saucy/PluginUI.cs	543	translate	P1	Play sound upon completion		完成時播放音效	
+bfe29bb0bd	Saucy/PluginUI.cs	552	translate	P1	Select Sound		選擇音效	
+e5450a7608	Saucy/PluginUI.cs	553	internal-id	-				
+d1442e5565	Saucy/PluginUI.cs	555	internal-id	-	Sounds			folder, file or addon name
+949071a035	Saucy/PluginUI.cs	558	preserve	-	{0}			
+ce1c9356e4	Saucy/PluginUI.cs	568	translate	P1	Open Sound Folder		開啟音效資料夾	
+d49538af3b	Saucy/PluginUI.cs	570	preserve	-	explorer.exe			
+01155b1988	Saucy/PluginUI.cs	570	preserve	-	{0}			
+e415cf01ab	Saucy/PluginUI.cs	570	internal-id	-	Sounds			folder, file or addon name
+7867c4d60e	Saucy/PluginUI.cs	572	translate	P1	Drop any MP3 files into the sound folder to add your own custom sounds.		將任何 MP3 檔案放入音效資料夾，即可加入自訂音效。	
+77202b5a56	Saucy/PluginUI.cs	583	translate	P2	GateType: {0}		GateType：{0}	
+63f3ceee23	Saucy/PluginUI.cs	584	translate	P2	GatePositionType: {0}		GatePositionType：{0}	
+a5b29ce154	Saucy/PluginUI.cs	585	translate	P2	Flags: {0}		Flags：{0}	
+f28443ca78	Saucy/PluginUI.cs	586	translate	P2	IsRunningGate: {0}		IsRunningGate：{0}	
+dd436b0e81	Saucy/PluginUI.cs	587	translate	P2	IsAcceptingGate: {0}		IsAcceptingGate：{0}	
+f988bacdf5	Saucy/Saucy.cs	31	preserve	-	Saucy			
+b2b272489c	Saucy/Saucy.cs	35	preserve	-	/saucy			
+b1362e571b	Saucy/Saucy.cs	59	preserve	-	Saucy			
+6eb926771e	Saucy/Saucy.cs	59	preserve	-	https://ko-fi.com/taurenkey			
+7006f5969a	Saucy/Saucy.cs	68	translate	P0	Opens the Saucy menu.		開啟 Saucy 選單。	
+d6d19bb8d4	Saucy/Saucy.cs	260	preserve	-	TripleTriadResult			
+7bbc6b099f	Saucy/Saucy.cs	297	log	-	state update failed			
+060383cf19	Saucy/Saucy.cs	366	internal-id	-	Talk			addon name
+0a21f5f7de	Saucy/Saucy.cs	382	internal-id	-	Sounds			folder, file or addon name
+89b5610094	Saucy/Saucy.cs	382	internal-id	-	{0}.mp3			folder, file or addon name
+6bd84839f4	Saucy/Saucy.cs	411	preserve	-	tt			
+c9971fee12	Saucy/Saucy.cs	413	preserve	-	go			
+d75e6fb3b2	Saucy/Saucy.cs	416	translate	P0	[Saucy] Triad Module Enabled!	Triad=九宮幻卡#Addon:9529:0	[Saucy] 九宮幻卡模組已啟用！	
+a4759d642d	Saucy/Saucy.cs	420	preserve	-	play			
+4928dae480	Saucy/Saucy.cs	426	translate	P0	[Saucy] Play X Amount of Times Enabled!		[Saucy] 已啟用遊玩 X 次！	
+bbca5441d1	Saucy/Saucy.cs	431	translate	P0	[Saucy] Incorrect value specified: {0}		[Saucy] 指定的數值不正確：{0}	
+e69cf70934	Saucy/Saucy.cs	436	preserve	-	stop			
+786ae6164a	Saucy/Saucy.cs	439	translate	P0	[Saucy] Triad Module Disabled!	Triad=九宮幻卡#Addon:9529:0	[Saucy] 九宮幻卡模組已停用！	
+141d57e6d1	Saucy/Saucy.cs	443	preserve	-	cards			
+f6f589a864	Saucy/Saucy.cs	445	preserve	-	any			
+e2c631c7c2	Saucy/Saucy.cs	448	translate	P0	[Saucy] Play Until Any Cards Drop Enabled!	Card List=幻卡#Addon:9339:0	[Saucy] 已啟用持續遊玩直到掉落任何幻卡！	
+c386ec9aab	Saucy/Saucy.cs	450	preserve	-	all			
+eb983b5c7e	Saucy/Saucy.cs	453	translate	P0	[Saucy] Play Until All Cards Drop from NPC at Least X Times Enabled!	NPC=NPC#glossary;Card List=幻卡#Addon:9339:0	[Saucy] 已啟用持續遊玩直到該 NPC 的所有幻卡各至少掉落 X 次！	
+e8c001c34b	Saucy/Saucy.json	4	hardcoded	P0	When working for MGP is too much effort.	MGP=金碟幣#Addon:9361:0	為金碟幣打工太費力的時候。	
+aaf279f2a2	Saucy/Saucy.json	5	hardcoded	P0	Automates certain Gold Saucer mini-games.	Gold Saucer=金碟遊樂園#Addon:8612:0	自動進行部分金碟遊樂園小遊戲。	
+cadfc91c58	Saucy/TripleTriad/TriadAutomater.cs	40	preserve	-	TripleTriad			
+08aaee5155	Saucy/TripleTriad/TriadAutomater.cs	85	preserve	-	TripleTriadSelDeck			
+6195aea411	Saucy/TripleTriad/TriadAutomater.cs	85	preserve	-	TripleTriad			
+60c08f8105	Saucy/TripleTriad/TriadAutomater.cs	120	preserve	-	TripleTriadRequest			
+a5f3646611	Saucy/TripleTriad/TriadAutomater.cs	120	preserve	-	TripleTriad			
+47dccd80c9	Saucy/TripleTriad/TriadAutomater.cs	134	preserve	-	/logout			
+bbe387f20c	Saucy/TripleTriad/TriadAutomater.cs	152	preserve	-	SelectYesno			
+c816bc0bf0	Saucy/TripleTriad/TriadAutomater.cs	160	log	-	SelectYesno {0} addon {1}			
+77778010a0	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	58	log	-	exception while parsing! retry:{0}			
+36d0bbbb7c	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	64	log	-	retrying game data parsers...			
+d8c411ba78	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	101	log	-	Loaded game data for cards:{0}, npcs:{1}			
+e284dbdd43	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	129	log	-	Failed to parse rules (got:{0}, expected:{1})			
+63b7ab4d07	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	138	preserve	-				
+93180a4424	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	151	log	-	Failed to parse rules (got:{0}, expected:{1})			
+2da6406349	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	178	log	-	Failed to parse card types (got:{0}, expected:{1})			
+608d42649c	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	183	log	-	Failed to parse card rarities (got:{0}, expected:{1})			
+3804db0c52	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	208	log	-	Failed to assign card data (got:{0}, expected:{1})			
+fe3551756c	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	226	log	-	Failed to parse card data (D:{0}, N:{1})			
+4bd8dc1b84	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	265	log	-	Failed to parse npc data (missing ids)			
+d9cdafc03b	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	289	log	-	Failed to parse npc data (NN:{0}, NB:{1})			
+ca7512926b	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	316	log	-	Failed to parse npc data (rule.id:{0})			
+d2c34fff53	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	326	log	-	Failed to match npc rules! (rule.id:{0})			
+bea968f7dc	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	337	log	-	Failed to parse npc data (num CF:{0})			
+3c6b17fb69	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	348	log	-	Failed to parse npc data (card.id:{0})			
+82327f8461	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	363	log	-	Failed to parse npc data (num CV:{0})			
+d5638ec908	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	374	log	-	Failed to parse npc data (card.id:{0})			
+5272b9d383	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	498	parser	-	-Karte			
+eed07d0235	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	498	parser	-				
+089ebe0307	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	503	parser	-	-Karte			
+51fa7208c0	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	503	parser	-				
+3445b71fed	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	508	parser	-	-Karten			
+55511d689b	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	508	parser	-				
+fd74f38f89	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	523	preserve	-	??			
+ead44cc685	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	524	log	-	Failed to parse npc reward data! npc:{0} ({1}), rewardId:{2} ({3} | {4})			
+addfe60948	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	582	log	-	Failed to find achievId for triadId:{0}			
+a8ca851f0e	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	598	log	-	Failed to match npc reward data! npc:{0}, key:{1}, card:{2}			
+d7a52e4b6d	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	609	log	-	Failed to match npc reward data! npc:{0}, key:{1}			
+5c5b165500	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	620	parser	-	the			name-fixing tokens for card and NPC names
+dd3199e01f	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	620	parser	-	goe			name-fixing tokens for card and NPC names
+0ceb30e1f1	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	620	parser	-	van			name-fixing tokens for card and NPC names
+68f53b5f97	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	620	parser	-	des			name-fixing tokens for card and NPC names
+6c56b922b0	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	620	parser	-	sas			name-fixing tokens for card and NPC names
+2eec46e25e	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	620	parser	-	yae			name-fixing tokens for card and NPC names
+107ae22e34	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	620	parser	-	tol			name-fixing tokens for card and NPC names
+63ac9416cb	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	620	parser	-	der			name-fixing tokens for card and NPC names
+cb6bbd0b17	Saucy/TripleTriad/TriadBuddy/data/GameDataLoader.cs	620	parser	-	rem			name-fixing tokens for card and NPC names
+bcda8da11c	Saucy/TripleTriad/TriadBuddy/data/GameUIParser.cs	43	log	-	[{0}-{1}-{2}-{3}], tex:{4}			solver or UI reader debug text
+7ca6b012e6	Saucy/TripleTriad/TriadBuddy/data/GameUIParser.cs	54	log	-	[{0}-{1}-{2}-{3}], type:{4}, rarity:{5}			solver or UI reader debug text
+0b112f86f9	Saucy/TripleTriad/TriadBuddy/data/GameUIParser.cs	85	log	-	page:{0}, cell:{1}, mode:{2}, id:{3}			solver or UI reader debug text
+9d314719cc	Saucy/TripleTriad/TriadBuddy/data/GameUIParser.cs	92	log	-	page:{0}, cell:{1}, mode:{2}			solver or UI reader debug text
+62e827f92e	Saucy/TripleTriad/TriadBuddy/data/GameUIParser.cs	101	log	-	failed to match card: {0}			
+44f5e05856	Saucy/TripleTriad/TriadBuddy/data/GameUIParser.cs	118	log	-	failed to match rule: {0}			
+518bfd8fc0	Saucy/TripleTriad/TriadBuddy/data/GameUIParser.cs	150	log	-	failed to match npc: {0}			
+2aff2bcc8c	Saucy/TripleTriad/TriadBuddy/data/GameUIParser.cs	150	preserve	-	, 			
+2b5770eaf5	Saucy/TripleTriad/TriadBuddy/data/GameUIParser.cs	160	log	-	failed to match npc: {0}, is it pvp?			
+3db74fbd92	Saucy/TripleTriad/TriadBuddy/data/GameUIParser.cs	160	preserve	-	, 			
+447bcd5216	Saucy/TripleTriad/TriadBuddy/data/TriadCardDB.cs	17	log	-	(hidden)			solver or UI reader debug text
+5074b494f1	Saucy/TripleTriad/TriadBuddy/data/TriadCardDB.cs	76	parser	-	.tex			
+426f7006f6	Saucy/TripleTriad/TriadBuddy/data/TriadCardDB.cs	78	preserve	-	082000/082			
+9962dce0ef	Saucy/TripleTriad/TriadBuddy/data/TriadCardDB.cs	97	preserve	-	087000/087			
+6f54874b53	Saucy/TripleTriad/TriadBuddy/data/TriadCardDB.cs	98	preserve	-	088000/088			
+5f69e79ca8	Saucy/TripleTriad/TriadBuddy/data/TriadNpcDB.cs	46	parser	-	\\[[a-z]\\]			
+24360e8147	Saucy/TripleTriad/TriadBuddy/data/TriadNpcDB.cs	46	parser	-	.*			
+1d165a4950	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	13	preserve	-	Triad Buddy			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+fb08b21811	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	15	preserve	-	TriadBuddy			
+dace2bf6c7	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	31	internal-id	-	de			language code or resource prefix
+0bc9bc9ec5	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	31	internal-id	-	en			language code or resource prefix
+f54d4f10ec	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	31	internal-id	-	es			language code or resource prefix
+628c1cbc31	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	31	internal-id	-	fr			language code or resource prefix
+365531100f	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	31	internal-id	-	ja			language code or resource prefix
+53719bbe7b	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	31	internal-id	-	ko			language code or resource prefix
+67b1ce76e5	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	31	internal-id	-	zh			language code or resource prefix
+8429ac6120	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	45	internal-id	-	{0}.assets.loc.			language code or resource prefix
+96cb83ed1b	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	45	preserve	-				
+4254f85c75	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	108	preserve	-	Cmd_Status			
+07786d5927	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	108	preserve	-	Show state of {0} plugin	plugin=插件#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+04f30a022f	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	109	preserve	-	/triadbuddy			
+fa269d3532	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	114	preserve	-				
+584f8b804d	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	114	preserve	-				
+f8f9b8db80	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	131	preserve	-	Cmd_Status			
+68c8ac7dd5	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	131	preserve	-	Show state of {0} plugin	plugin=插件#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+0aea70013c	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	136	preserve	-	/triadbuddy			
+15e906e348	Saucy/TripleTriad/TriadBuddy/plugin/Plugin.cs	171	log	-	state update failed			
+63fd8088b8	Saucy/TripleTriad/TriadBuddy/plugin/PluginOverlays.cs	108	preserve	-	...			
+48188b8a54	Saucy/TripleTriad/TriadBuddy/plugin/PluginOverlays.cs	108	preserve	-	P0			
+71fb1ea49f	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardInfo.cs	30	preserve	-	Card Info	Card=幻卡名稱#Addon:9512:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+01166c3fff	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardInfo.cs	69	preserve	-	CI_NpcReward			
+12cbee9395	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardInfo.cs	69	preserve	-	NPC reward:	NPC=NPC#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+3c04d631a2	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardInfo.cs	70	preserve	-	CI_ShowMap			
+058f8572f4	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardInfo.cs	70	preserve	-	Show on map	Show on Map=顯示記錄地點#Addon:8176:0;Show on Map=顯示交易地點#Addon:8887:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+1495b7d91a	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardInfo.cs	71	preserve	-	CI_NotAvail			
+8f62e87ed2	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardInfo.cs	71	preserve	-	Not available	Not Available=現在無法領取任務。#Addon:3681:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+5d264db207	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardInfo.cs	131	preserve	-	{0:X}-{1:X}-{2:X}-{3:X}			
+d730e6219e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardInfo.cs	180	preserve	-	{0} {1}			
+4bcf539cec	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardInfo.cs	197	preserve	-				
+42a498b89f	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardInfo.cs	220	preserve	-	, 			
+2443e730de	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardInfo.cs	226	preserve	-	--			
+03f48174a8	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	52	preserve	-	Card Search	Card=幻卡名稱#Addon:9512:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+8b9aeb9356	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	110	preserve	-	CS_NpcOnly			
+45a7e1df2b	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	110	preserve	-	NPC matches only	NPC Matches=多瑪方城戰戰績（電腦對戰）#Addon:12371:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+2ec0efc716	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	111	preserve	-	CS_NotOwnedOnly			
+e5e274832b	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	111	preserve	-	Not owned only			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+7813b9772a	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	112	preserve	-	CS_FilterActive			
+1340de8f90	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	112	preserve	-	(Collection filtering is active)	Collection=重要物品#Addon:12790:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+2390d1818b	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	113	preserve	-	CS_BeatenNpc			
+e7e0a6956e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	113	preserve	-	Hide beaten once			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+ed177a5e6e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	114	preserve	-	CS_CompletedNpc			
+6671779b3a	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	114	preserve	-	Hide completed			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+829dbf5161	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	115	preserve	-	CS_TabCards			
+57e4ee4ef5	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	115	preserve	-	Cards			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+c7b43a0df2	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	116	preserve	-	CS_TabNpc			
+d20e913fa2	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	116	preserve	-	NPC	NPC=NPC#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+620b3f79c2	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	119	preserve	-	CI_NpcReward			
+e40797a730	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	119	preserve	-	NPC reward:	NPC=NPC#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+7a595e1b97	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	120	preserve	-	CI_ShowMap			
+f7feef44c6	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	120	preserve	-	Show on map	Show on Map=顯示記錄地點#Addon:8176:0;Show on Map=顯示交易地點#Addon:8887:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+b6d3e998ca	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	121	preserve	-	CI_NotAvail			
+732ffff62e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	121	preserve	-	Not available	Not Available=現在無法領取任務。#Addon:3681:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+1664024156	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	124	preserve	-	NS_Title			
+a603137bf5	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	124	preserve	-	NPC stats	NPC=NPC#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+3a32aef9a7	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	125	preserve	-	NS_DropPerMatch			
+1dd2358b2b	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	125	preserve	-	MGP per match:	MGP=獲得金碟幣#Addon:9267:0;MGP=金碟幣#Addon:9361:0;MGP=所持金碟幣#Addon:9534:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+a44388f9fb	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	191	internal-id	-				
+001c77edfb	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	214	preserve	-				
+7fd101bb2f	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	216	internal-id	-				
+0090630780	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	227	preserve	-	[{0}] {1} {2}			
+6fc9f3eecb	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	275	preserve	-				
+19b00ef7a0	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	277	internal-id	-				
+8c7bae2361	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	351	preserve	-	{0} {1}			
+77a9cb6ee7	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	363	preserve	-	,			
+ebf890302e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	363	preserve	-				
+8c58cfaeff	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	370	preserve	-	0.#			
+2ff80aeb49	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	375	preserve	-	{0} {1}			
+e0a4dbdc06	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	380	internal-id	-				
+f5ad79fed3	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	386	preserve	-	{0} {1}			
+6f288c5a3c	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowCardSearch.cs	394	preserve	-	{0}  {1}			
+8d5904fc11	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	34	preserve	-	Deck Eval			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+b8e3db3028	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	75	preserve	-	DE_Evaluating			
+430026d6df	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	75	preserve	-	Evaluating decks...			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+ebcb7a28bb	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	76	preserve	-	DE_WinChance			
+14e7990782	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	76	preserve	-	win {0:P0}			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+719e6cc69c	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	77	preserve	-	DE_Failed			
+d07cf35963	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	77	preserve	-	Err.. Can't find best deck :<			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+4b90ee9020	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	78	preserve	-	DE_NoProfileDecks			
+111817647b	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	78	preserve	-	Err.. No decks to evaluate			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+2e5cefbc92	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	79	preserve	-	DE_Optimize			
+84292e6b3b	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	79	preserve	-	Optimize deck			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+8fead0fcfb	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	80	preserve	-	NS_Title			
+6c70af5eab	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	80	preserve	-	NPC stats	NPC=NPC#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+df1b12dfe3	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	81	preserve	-	ST_StatusPvP			
+ccc2d10525	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	81	preserve	-	PvP match	PvP=狼印戰績#Addon:834:0;PvP=PvP技能#Addon:4900:0;PvP=PvP#Addon:7744:0;PvP=PvP任務#Addon:102614:0;PvP=PvP任務中#OnlineStatus:13:6		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+adf5a38fac	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	97	preserve	-	-			
+6d1c206a04	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	124	preserve	-				
+ce67dfe318	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	130	preserve	-				
+557dcff7a1	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	135	preserve	-	{0} {1:P0}			
+df7dfdc9e5	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	142	preserve	-	{0} -- 			
+38dc43b592	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	143	preserve	-				
+4b20dce528	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	148	preserve	-				
+4baa3a0c30	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckEval.cs	153	preserve	-	-			
+d2a893b5ae	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	68	preserve	-	Deck Optimizer			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+c39a47fa9c	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	122	preserve	-	DO_Title			
+174594b631	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	122	preserve	-	Deck Optimizer			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+5a8b64bb85	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	123	preserve	-	DO_Npc			
+1206312396	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	123	preserve	-	Npc:	NPC=NPC#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+7954c4f96a	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	124	preserve	-	DO_RegionRules			
+69371c8136	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	124	preserve	-	Region rules:	Region=區域#Addon:870:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+50e219f873	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	125	preserve	-	DO_WinChance			
+9943d6ba14	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	125	preserve	-	Win chance:			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+e0e1722966	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	126	preserve	-	DO_DeckScore			
+ea68ba80b5	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	126	preserve	-	Deck score:			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+768633ce51	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	127	preserve	-	DO_TimeRemaining			
+e3b994c75e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	127	preserve	-	Time remaining:	Time Remaining=剩餘時間#Addon:6164:0;Time Remaining=時間剩餘#Addon:11615:0;Time Remaining=按剩餘時間排序#Addon:13865:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+0dca6eacdb	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	128	preserve	-	DO_CollectionPage			
+5e33068946	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	128	preserve	-	Collection page: {0}	Collection=重要物品#Addon:12790:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+08299f5a8c	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	129	preserve	-	DO_DeckBuilderPage			
+f2db45ff46	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	129	preserve	-	Deck builder page: {0}			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+6757d6b001	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	130	preserve	-	DO_Start			
+44ae17daf3	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	130	preserve	-	Optimize deck			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+e9dd79a53e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	131	preserve	-	DO_Abort			
+6e895cdb6b	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	131	preserve	-	Abort			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+b426caf6fe	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	132	preserve	-	DO_Guess			
+de2fc30c9a	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	132	preserve	-	Guess			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+2a4a4cc879	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	144	preserve	-				
+74663aefc3	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	173	preserve	-	, 			
+1e63b3155d	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	219	internal-id	-	ui/uld/CardTripleTriad.tex			game texture path
+33dd5e0497	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	247	preserve	-	??			
+a8895d36dd	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	251	preserve	-	--			
+b87850c21d	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	293	preserve	-	P0			
+8e6075b8bd	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	293	parser	-	%			
+6092312528	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	293	parser	-	%%			
+90984726f8	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	311	preserve	-	P0			
+7ebc5bc56e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	311	parser	-	%			
+d2aca94601	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	311	parser	-	%%			
+5f0f31fa4e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	319	preserve	-	--			
+d1eebad091	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	319	preserve	-	0			
+38899a4ca9	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	388	preserve	-	X			
+f715f56bfe	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	389	preserve	-	X			
+74afe3d58a	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	390	preserve	-	X			
+04d53b72a4	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	391	preserve	-	X			
+132e119169	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	397	preserve	-	#			
+ae93b6b230	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	452	preserve	-	[{0}] {1} {2}			
+a94d315e69	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	460	preserve	-	\n\n			
+2721804516	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	461	preserve	-				
+a7a711cf50	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	464	preserve	-	\n\n			
+dd89e31c24	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	465	preserve	-				
+96f0ed38eb	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	491	preserve	-	{0:D2}h:{1:D2}m:{2:D2}s			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+72a5b3ba84	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	495	preserve	-	{0:D2}m:{1:D2}s			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+1c0bbcb2a6	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	499	preserve	-	{0:D2}s			
+5bcfec6de3	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	513	log	-	Failed to start deck optimizer			
+da7c7c8155	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	535	preserve	-	--			
+e8e11e9e78	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	542	preserve	-	--			
+a4594fd376	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckOptimize.cs	579	log	-	Failed to start deck optimizer			
+c8d000c110	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckSearch.cs	26	preserve	-	Deck Search			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+22eddbf116	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckSearch.cs	107	preserve	-				
+656034cb7c	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckSearch.cs	110	internal-id	-				
+51bd10ba73	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowDeckSearch.cs	116	preserve	-	[{0}] {1} {2}			
+6cd920c901	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	33	preserve	-	NPC stats	NPC=NPC#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+f17f203bb8	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	60	preserve	-	NS_Title			
+6bbc880e2e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	60	preserve	-	NPC stats	NPC=NPC#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+1ed0e5ef5e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	61	preserve	-	NS_NumMacthes			
+75b3c67884	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	61	preserve	-	Num tracked matches: {0}			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+2e085a4605	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	62	preserve	-	NS_Reset			
+d89b5e8f65	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	62	preserve	-	Reset			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+b32c0a4510	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	63	preserve	-	NS_Copy			
+82b9c4fc03	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	63	preserve	-	Copy			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+eb6b1d9ad3	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	64	preserve	-	NS_GameStats			
+d10ec483cd	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	64	preserve	-	Game stats:			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+78771e1e55	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	65	preserve	-	NS_GameStatsWins			
+1504681478	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	65	preserve	-	{0} wins			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+d353cd2670	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	66	preserve	-	NS_GameStatsDraws			
+f2c10bafde	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	66	preserve	-	{0} draws			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+ec8977deaf	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	67	preserve	-	NS_GameStatsLosses			
+04db2dfd2e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	67	preserve	-	{0} losses			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+573293d644	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	68	preserve	-	NS_DropStats			
+7e911a4114	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	68	preserve	-	Reward stats:	Reward=報酬#Addon:463:0;Reward=獎勵#Addon:1885:0;Reward=完成獎勵#Addon:1887:0;Reward=獲得道具#Addon:2347:0;Reward=選擇獎勵#Addon:6504:0;Reward=道具報酬#Addon:13777:0;Reward=酬勞#Addon:14442:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+ee69521f0d	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	69	preserve	-	NS_DropMGPAvg			
+24bf0bc52a	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	69	preserve	-	MGP: {0}	MGP=獲得金碟幣#Addon:9267:0;MGP=金碟幣#Addon:9361:0;MGP=所持金碟幣#Addon:9534:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+0e2a904a1c	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	70	preserve	-	NS_DropCardName			
+f3d94b5bb6	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	70	preserve	-	{0} card: {1}			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+975d894fb5	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	71	preserve	-	NS_DropPerMatch			
+822f9758aa	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	71	preserve	-	MGP per match:	MGP=獲得金碟幣#Addon:9267:0;MGP=金碟幣#Addon:9361:0;MGP=所持金碟幣#Addon:9534:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+4c6cd92b0a	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	72	preserve	-	NS_DropIncludesSelling			
+6b4f0687fb	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	72	preserve	-	Includes MGP from selling cards	MGP=獲得金碟幣#Addon:9267:0;MGP=金碟幣#Addon:9361:0;MGP=所持金碟幣#Addon:9534:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+a0d0e057bc	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	107	preserve	-				
+6800d612d0	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	112	preserve	-				
+abb4ab973f	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	112	preserve	-	,			
+71c420f6a4	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	114	preserve	-				
+415dea0f75	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	114	preserve	-	,			
+4ff1f1bbb1	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	116	preserve	-				
+fff348e47b	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	119	preserve	-	P1			
+b01540c0a4	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	119	parser	-	%			
+75d88d85f3	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	119	parser	-	%%			
+ed4dc22078	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	120	preserve	-				
+a0a9f5f992	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	125	preserve	-				
+2dff9dd55f	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	127	preserve	-				
+1cf247d3b8	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	139	preserve	-				
+09794c2c2a	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	147	preserve	-	P1			
+84cc5b5ea9	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	147	parser	-	%			
+82b108caa1	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	147	parser	-	%%			
+15f41a2fb4	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	160	preserve	-	{0:0.#}			
+b3b2279508	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	162	preserve	-				
+1a0154f0f7	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	166	preserve	-	--			
+8d8625d7e2	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	185	preserve	-	--			
+939a7a383f	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	191	preserve	-	{0} stats:\n{1} matches (W:{2}/D:{3}/L:{4})			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+52e381702f	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	202	preserve	-	\n[{0}]:{1} => {2}			
+f32271595d	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowNpcStats.cs	209	preserve	-	\nno card drops			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+eff2d2a465	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	56	preserve	-	Triad Buddy			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+c8c05aaeef	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	83	preserve	-	ST_Status			
+c5d994064a	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	83	preserve	-	Status:			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+86fc1fe794	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	84	preserve	-	ST_StatusNotActive			
+5c3cc398b6	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	84	preserve	-	Minigame not active			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+9cffb77ac6	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	85	preserve	-	ST_StatusPvP			
+36bf1388e2	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	85	preserve	-	PvP match	PvP=狼印戰績#Addon:834:0;PvP=PvP技能#Addon:4900:0;PvP=PvP#Addon:7744:0;PvP=PvP任務#Addon:102614:0;PvP=PvP任務中#OnlineStatus:13:6		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+32d92d636f	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	86	preserve	-	ST_StatusActive			
+ca4cd6a678	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	86	preserve	-	Active			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+6fd15644e4	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	87	preserve	-	ST_GameData			
+6749caec30	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	87	preserve	-	Game data:			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+1fc19389aa	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	88	preserve	-	ST_GameDataError			
+590892a017	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	88	preserve	-	missing! solver disabled			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+298da08b8d	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	89	preserve	-	ST_GameDataLog			
+4d5eb8d5e9	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	89	preserve	-	cards: {0}, npcs: {1}	NPCs=NPC#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+9de1535fea	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	90	preserve	-	ST_PrepNpc			
+2445d6ba69	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	90	preserve	-	Prep.NPC:	NPC=NPC#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+0c8d8055f4	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	91	preserve	-	ST_PrepRules			
+3755df23fc	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	91	preserve	-	Prep.Rules:			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+608300255a	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	92	preserve	-	ST_GameNpc			
+c403d35b3f	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	92	preserve	-	Solver.NPC:	NPC=NPC#glossary		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+74f10060d5	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	93	preserve	-	ST_GameMove			
+234a059c83	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	93	preserve	-	Solver.Move:			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+6fb9375b99	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	94	preserve	-	ST_GameMoveDisabled			
+d43031e1d9	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	94	preserve	-	disabled			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+329d507ffc	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	95	preserve	-	ST_BoardXLeft			
+0feb3ffa77	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	95	preserve	-	left			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+9be6f1aa6a	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	96	preserve	-	ST_BoardXCenter			
+79d3ba49c6	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	96	preserve	-	center			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+d1a8e06359	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	97	preserve	-	ST_BoardXRight			
+5f63add376	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	97	preserve	-	right			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+aefed729b4	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	98	preserve	-	ST_BoardYTop			
+81355e2157	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	98	preserve	-	top			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+6b98167b82	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	99	preserve	-	ST_BoardYCenter			
+3883236458	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	99	preserve	-	center			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+3c5dded402	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	100	preserve	-	ST_BoardYBottom			
+47767afbe7	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	100	preserve	-	bottom			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+1355c9f1d5	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	101	preserve	-	ST_BoardXYCenter			
+ec106bb992	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	101	preserve	-	center			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+6cffad7ba8	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	102	preserve	-	ST_DebugMode			
+d3afc3f5dd	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	102	preserve	-	Show debug details			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+1b8a2075f7	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	103	preserve	-	CFG_GameToggleHints			
+9e34e99a81	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	103	preserve	-	Show solver hints in game			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+b900233663	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	104	preserve	-	CFG_DeckEditHighlights			
+7264e47383	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	104	preserve	-	Show highlights in deck edit	In Deck=已收錄#Addon:9515:0		unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+6047ef6a84	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	105	preserve	-	CFG_OptimizerParallelLoad			
+6929197377	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	105	preserve	-	CPU usage for Deck Optimizer			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+35a20a9e70	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	106	preserve	-	CFG_OptimizerParallelLoadHint			
+400c281c75	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	106	preserve	-	Controls number of logical processors used for calculations. Does not reduce load of individual CPUs!			unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+2df60b6443	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	156	preserve	-				
+7c87e2d329	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	160	preserve	-	({0} / {1})			
+da7b473b49	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	162	internal-id	-				
+99a6a38ae1	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	162	preserve	-	%d%%			
+d5618e7c5c	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	230	preserve	-				
+f5050f1a6e	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	244	preserve	-				
+d01a74690c	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	247	preserve	-	, 			
+985a1685da	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	253	preserve	-	, 			
+071f91920b	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	269	preserve	-	--			
+43221b4422	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	285	preserve	-	??			
+594b87f3e4	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	290	preserve	-	{0}, {1}			
+8b8612bece	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	293	preserve	-	[{0}] {1} => {2}			
+340769ee9d	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	297	preserve	-	--			
+320dcce752	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	321	preserve	-	{0}			
+a88ce85a35	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	325	preserve	-				
+1f34236517	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	328	preserve	-	, 			
+420e616faa	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	335	preserve	-	{0}			
+2ce9934209	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	338	preserve	-	{0}			
+4a28fabe91	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	342	preserve	-	{0}			
+04878ae736	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	467	preserve	-	??			
+2d14861a17	Saucy/TripleTriad/TriadBuddy/plugin/PluginWindowStatus.cs	467	preserve	-	-			
+e43705264f	Saucy/TripleTriad/TriadBuddy/plugin/Solver.cs	132	preserve	-	??			
+082edccbe9	Saucy/TripleTriad/TriadBuddy/plugin/Solver.cs	133	preserve	-	??			
+cd263e9298	Saucy/TripleTriad/TriadBuddy/plugin/Solver.cs	134	log	-	Solver selected card [{0}]:{1}, but game wants: [{2}]:{3} !			
+fefcaf191e	Saucy/TripleTriad/TriadBuddy/plugin/Solver.cs	140	log	-	  suggested move: [{0}] {1} {2} (expected: {3})			solver or UI reader debug text
+1f870cf5e7	Saucy/TripleTriad/TriadBuddy/plugin/Solver.cs	142	preserve	-	??			
+2d4282fc81	Saucy/TripleTriad/TriadBuddy/plugin/Solver.cs	282	log	-	ignore deck eval, same input data			solver or UI reader debug text
+52eec63ea7	Saucy/TripleTriad/TriadBuddy/plugin/Solver.cs	382	log	-	id:{0}			solver or UI reader debug text
+3a0222ca7c	Saucy/TripleTriad/TriadBuddy/plugin/Solver.cs	433	log	-	deck[{0}]:'{1}', {2}			solver or UI reader debug text
+4c13610f11	Saucy/TripleTriad/TriadBuddy/plugin/SolverGame.cs	100	preserve	-	??			
+4f98c17a3d	Saucy/TripleTriad/TriadBuddy/plugin/SolverGame.cs	101	preserve	-	??			
+37612d0de4	Saucy/TripleTriad/TriadBuddy/plugin/SolverGame.cs	102	log	-	Solver selected card [{0}]:{1}, but game wants: [{2}]:{3} !			
+a3b5834707	Saucy/TripleTriad/TriadBuddy/plugin/SolverGame.cs	108	log	-	  suggested move: [{0}] {1} {2} (expected: {3})			solver or UI reader debug text
+e294543b47	Saucy/TripleTriad/TriadBuddy/plugin/SolverGame.cs	110	preserve	-	??			
+3805b98373	Saucy/TripleTriad/TriadBuddy/plugin/SolverPreGameDecks.cs	88	log	-	ignore deck eval, same input data			solver or UI reader debug text
+8f94e4d9be	Saucy/TripleTriad/TriadBuddy/plugin/SolverPreGameDecks.cs	197	log	-	id:{0}			solver or UI reader debug text
+463902a113	Saucy/TripleTriad/TriadBuddy/plugin/SolverPreGameDecks.cs	248	log	-	deck[{0}]:'{1}', {2}			solver or UI reader debug text
+0399eb61a1	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderGamesResults.cs	24	preserve	-	GoldSaucerReward			
+aa7ddee4d1	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderGamesResults.cs	103	log	-	{0}			
+c471593eca	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadCardList.cs	67	preserve	-	GSInfoCardList			
+78faa799cf	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadCardList.cs	88	log	-	using agentPtr from failsafe: {0:X}			
+52a9c7e062	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadCardList.cs	193	log	-	CardList reader error: 			
+7522fe95f8	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadDeckEdit.cs	36	preserve	-	GSInfoEditDeck			
+eb3fe19b11	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadDeckEdit.cs	92	preserve	-				
+d94c8c8eb4	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadDeckEdit.cs	123	preserve	-	088000/{0:D6}			
+f33038834c	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadDeckEdit.cs	166	preserve	-	GSInfoCardDeck			
+1d029205a2	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadGame.cs	82	preserve	-	TripleTriad			
+d8dce7cfa2	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadGame.cs	164	log	-	ui reader error: 			
+d17943c606	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadGame.cs	282	preserve	-				
+7b0ec75491	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadPrep.cs	117	preserve	-				
+5830d5092f	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadPrep.cs	119	preserve	-				
+cb3bbc799e	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadPrep.cs	124	preserve	-				
+420fc5debf	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadPrep.cs	126	preserve	-				
+5fa466d02a	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadPrep.cs	129	preserve	-				
+ea652a5a92	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadPrep.cs	184	preserve	-				
+cfcf5ad7ab	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadPrep.cs	219	preserve	-	TripleTriadRequest			
+a8030e8cc5	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadPrep.cs	245	preserve	-	TripleTriadSelDeck			
+7e3a79169d	Saucy/TripleTriad/TriadBuddy/plugin/UIReaderTriadResults.cs	23	preserve	-	TripleTriadResult			
+4c2f043f39	Saucy/TripleTriad/TriadBuddy/plugin/UIStateTriadGame.cs	33	log	-	(empty)			solver or UI reader debug text
+d21ca15b6d	Saucy/TripleTriad/TriadBuddy/plugin/UIStateTriadGame.cs	35	log	-	[{0:X}-{1:X}-{2:X}-{3:X}], tex:{4}, owner:{5}			solver or UI reader debug text
+5abdf373ab	Saucy/TripleTriad/TriadBuddy/plugin/UIStateTriadGame.cs	38	log	-	 (locked)			solver or UI reader debug text
+ccb2e9189a	Saucy/TripleTriad/TriadBuddy/plugin/UIStateTriadGame.cs	48	preserve	-				
+48d12afd66	Saucy/TripleTriad/TriadBuddy/plugin/UnsafeReaderProfileGS.cs	83	log	-	Failed to read GS profile data, turning reader off			
+dbe4f76d12	Saucy/TripleTriad/TriadBuddy/plugin/UnsafeReaderTriadCards.cs	28	preserve	-	E8 ?? ?? ?? ?? 84 C0 0F 94 C0 88 43 58 45 33 FF			
+ee6b8437b9	Saucy/TripleTriad/TriadBuddy/plugin/UnsafeReaderTriadCards.cs	31	internal-id	-	E8 ?? ?? ?? ?? EB 35 8B FD			signature
+7c0a6dd060	Saucy/TripleTriad/TriadBuddy/plugin/UnsafeReaderTriadCards.cs	35	log	-	oh noes!			
+b2e515070e	Saucy/TripleTriad/TriadBuddy/plugin/UnsafeReaderTriadCards.cs	46	log	-	Failed to find triad card functions, turning reader off			
+23322af0fb	Saucy/TripleTriad/TriadBuddy/plugin/UnsafeReaderTriadDeck.cs	25	preserve	-	E8 ?? ?? ?? ?? BE ?? ?? ?? ?? 40 84 FF			
+f036ab9d05	Saucy/TripleTriad/TriadBuddy/plugin/UnsafeReaderTriadDeck.cs	30	preserve	-	e8 ?? ?? ?? ?? 84 c0 0f 94 c0 88 43 58			
+9b9097406c	Saucy/TripleTriad/TriadBuddy/plugin/UnsafeReaderTriadDeck.cs	34	log	-	oh noes!			
+05baa78bf3	Saucy/TripleTriad/TriadBuddy/plugin/UnsafeReaderTriadDeck.cs	46	log	-	Failed to find triad deck functions, turning reader off			
+ddd2b6eb64	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	108	preserve	-	[			
+cd6eced603	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	108	preserve	-	:			
+7cd2d2a4f4	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	108	preserve	-	]			
+d643c29659	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	113	preserve	-	[			
+4f5bd999cd	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	113	preserve	-	:			
+41ae9348a5	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	113	preserve	-	]			
+420d2973fa	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	118	preserve	-	[{0}] {1} {2} [{3}, {4}, {5}, {6}]			
+3310af5e88	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	122	preserve	-	 [			
+25aec0a1d8	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	122	preserve	-	]			
+fb792c00ed	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	122	preserve	-				
+2c522f8bae	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	127	preserve	-	[{0}] {1} {2} [{3}, {4}, {5}, {6}]			
+dd0ffaa258	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	131	preserve	-	 [			
+085d2d8256	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	131	preserve	-	]			
+140ce517ee	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	131	preserve	-				
+4d0e655d65	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	157	preserve	-	 			
+7b397ee28a	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	158	preserve	-	 +			
+fd6dbdde89	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	159	preserve	-	 -			
+f33245b37a	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadCard.cs	160	preserve	-				
+f929fabb85	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	201	preserve	-	K			
+54a3914c66	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	208	preserve	-	:			
+cfb09c46c7	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	212	preserve	-	U			
+1632d927e2	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	220	preserve	-	:			
+abf683053b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	269	preserve	-				
+51322778be	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	272	preserve	-	, 			
+388132b5f1	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	275	log	-	(none)			solver or UI reader debug text
+343c336eb0	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	279	log	-	 + unknown(			solver or UI reader debug text
+3aaea335e5	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	282	preserve	-	, 			
+b74abe3c7f	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	286	preserve	-	)			
+d6f82236df	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	290	log	-	, power:			solver or UI reader debug text
+19262e273f	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	426	log	-	Placed: 	Placed=佈置完畢的庭具#Addon:6267:0;Placed=已佈置#Addon:6837:0		solver or UI reader debug text
+b2f24c1f8e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	426	log	-	, Available: 			solver or UI reader debug text
+627d3d824e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	436	preserve	-	, 			
+5251aba4c5	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	444	log	-	none			solver or UI reader debug text
+f8da0b84fb	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	589	log	-	[SCREEN] Available: 			solver or UI reader debug text
+13cd81a535	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	599	preserve	-				
+65a5f4413d	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	599	log	-	:SWAP			solver or UI reader debug text
+77dd478deb	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	599	preserve	-				
+1af2866633	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	599	preserve	-	, 			
+5bd258424b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	607	log	-	none			solver or UI reader debug text
+74e1d93c6a	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	614	log	-	, Unknown: 			solver or UI reader debug text
+402f2abe7b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	624	preserve	-	:			
+f0840fa5ec	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	624	preserve	-	:			
+8920dded0b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	624	preserve	-	K			
+34d0d56f06	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	624	preserve	-	U			
+4290dfe017	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	624	log	-	:SWAP			solver or UI reader debug text
+34103de5f6	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	624	preserve	-				
+85992de3a7	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	624	preserve	-	, 			
+1edd1aaf81	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	632	log	-	(missing deck!)			solver or UI reader debug text
+56356e1288	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	641	log	-	 state> numPlaced:			solver or UI reader debug text
+f3d4912459	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	641	log	-	, numUnknownPlaced:			solver or UI reader debug text
+27b17e188b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	648	preserve	-	   [			
+5cc67e3d2b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	648	preserve	-	]:			
+5f9a3a2f55	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	648	preserve	-	??			
+c3ff36c9a9	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	649	log	-	 (SWAP)			solver or UI reader debug text
+5a9e7aee20	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	649	preserve	-	 (U)			
+fa6584e64d	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	649	preserve	-				
+743bc37ef0	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	650	preserve	-	 => 			
+7a2d1b54b8	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	650	log	-	available			solver or UI reader debug text
+434567a56b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeck.cs	650	log	-	nope			solver or UI reader debug text
+f5ec8fd327	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	150	log	-	Skip deck building, everything was locked	Deck Building=配置卡組#Addon:9861:0		solver or UI reader debug text
+9aa5e8eb92	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	166	log	-	GuessDeck: {0} / {1}			solver or UI reader debug text
+46e9d82599	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	264	log	-	, score: 			solver or UI reader debug text
+74f90f0558	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	303	log	-	Ascension filter...			solver or UI reader debug text
+eba4873dae	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	333	log	-	  [{0}]: score:{1} ({2})			solver or UI reader debug text
+def3917230	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	333	preserve	-	, 			
+3d62fe64cd	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	343	log	-	  best: {0}			solver or UI reader debug text
+20c53a3d8c	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	420	log	-	FindCardPool> priRarityThr:{0}, maxAvail:[{1},{2},{3},{4},{5}], reverse:{6}, ascention:{7}			solver or UI reader debug text
+e6aaa9ee76	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	457	log	-	>> adjusted for locking, numLocked:{0}, maxAvail:[{1},{2},{3},{4},{5}]			solver or UI reader debug text
+1910b93fde	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	498	log	-	>> card lists sorted, common:{0}			solver or UI reader debug text
+fb7ead98f2	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	508	log	-	  pri list[{0}]:{1}, rarity:{2}, avail:{3}			solver or UI reader debug text
+27771d076b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	546	log	-	>> num priority lists:{0}			solver or UI reader debug text
+247059d84a	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	577	log	-	>> adjusting common pool based on priSlots:{0} and drop:{1}% => {2}			solver or UI reader debug text
+d5c1dc2f5f	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	588	log	-	>> deck slot types:[{0}, {1}, {2}, {3}, {4}]			solver or UI reader debug text
+b0157bd9a6	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	692	log	-	Skip deck building, everything was locked	Deck Building=配置卡組#Addon:9861:0		solver or UI reader debug text
+e9b411f7e8	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	711	log	-	MaxDegreeOfParallelism: {0}			solver or UI reader debug text
+7c65f1471f	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	759	log	-	Building list of decks: 			solver or UI reader debug text
+34d47e3c87	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	759	log	-	ms, num:			solver or UI reader debug text
+7d557c1b68	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	777	preserve	-	N0			
+3d4ac0a9bb	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadDeckOptimizer.cs	782	preserve	-	N0			
+513979dff2	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameAgent.cs	20	preserve	-	??			
+fafbb59c31	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameAgent.cs	47	internal-id	-	Random			code name matched against rule names
+2d89498616	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameAgent.cs	316	preserve	-	DerpyCarlo			
+53a978fbc3	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameAgent.cs	397	preserve	-	CarloTheExplorer			
+c68c1a75a7	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameAgent.cs	457	preserve	-	CarloScored			
+012ebe6853	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	101	internal-id	-	None			code name matched against rule names
+883abe6e73	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	113	internal-id	-	Roulette	Roulette=轉盤#Addon:16918:0		code name matched against rule names
+55e429fc9b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	118	preserve	-	 (			
+4e4531dacb	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	118	preserve	-	)			
+b24739348d	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	118	preserve	-				
+f818a351d3	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	119	preserve	-	 (			
+31d35c3f8e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	119	preserve	-	)			
+c023408339	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	119	preserve	-				
+808a331a18	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	176	internal-id	-	All Open	All Open=全明牌#TripleTriadRule:2:0		code name matched against rule names
+6cf2e6d318	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	190	log	-	>> Open:{0}! red indices:{1}			solver or UI reader debug text
+eba36f1a62	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	190	preserve	-	, 			
+ea3afffd0a	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	231	internal-id	-	Three Open	Three Open=三明牌#TripleTriadRule:3:0		code name matched against rule names
+1fafd28816	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	242	internal-id	-	Sudden Death	Sudden Death=不勝不休#TripleTriadRule:5:0		code name matched against rule names
+21e1afca8b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	257	preserve	-				
+d2a96e004e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	297	preserve	-	:K, 			
+b8f8a189b6	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	311	preserve	-	:U, 			
+36ba8869ae	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	331	log	-	(board only)			solver or UI reader debug text
+47ebfb5a6e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	333	preserve	-	>> 			
+1d556ea565	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	333	log	-	! next turn:			solver or UI reader debug text
+c16c354dd2	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	333	log	-	, red:			solver or UI reader debug text
+4368375992	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	344	internal-id	-	Reverse			code name matched against rule names
+059f9ae597	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	366	internal-id	-	Fallen Ace	Fallen Ace=王牌殺手#TripleTriadRule:11:0		code name matched against rule names
+03f0ec3f39	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	400	internal-id	-	Same			code name matched against rule names
+f6e011960e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	445	preserve	-	>> 			
+105ba393b3	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	445	preserve	-	! [			
+0290edf7d1	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	445	preserve	-	] 			
+adc38dfe13	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	445	preserve	-	 => 			
+0579bcf7e9	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	457	internal-id	-	Plus			code name matched against rule names
+786a80caef	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	501	preserve	-	>> 			
+67975ec679	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	501	preserve	-	! [			
+42b2965c27	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	501	preserve	-	] 			
+d3fc554c89	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	501	preserve	-	 => 			
+ef9ce942ae	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	515	preserve	-	>> 			
+6fe51955d4	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	515	preserve	-	! [			
+52a9969239	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	515	preserve	-	] 			
+4e227abe05	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	515	preserve	-	 => 			
+605fd795c2	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	528	internal-id	-	Ascension			code name matched against rule names
+009e8a3176	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	545	preserve	-	>> 			
+3ab63795b8	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	545	preserve	-	! [			
+a215285b3d	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	545	preserve	-	] 			
+796405f833	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	545	log	-	 is: 			solver or UI reader debug text
+a2f3a6b0b3	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	545	preserve	-	+			
+d41df9ff03	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	545	preserve	-				
+10755ee534	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	567	preserve	-	>> 			
+4a2bc79ec8	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	567	preserve	-	! [			
+e03acffb63	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	567	preserve	-	] 			
+551d9e112c	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	567	log	-	 is: 			solver or UI reader debug text
+7705beb53c	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	567	preserve	-	+			
+3b149107f4	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	567	preserve	-				
+2dd4493f45	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	617	internal-id	-	Descension			code name matched against rule names
+c6be987e3b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	634	preserve	-	>> 			
+fe296f821c	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	634	preserve	-	! [			
+7dd9da8b01	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	634	preserve	-	] 			
+ea0395a949	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	634	log	-	 is: 			solver or UI reader debug text
+af0b53308c	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	634	preserve	-	+			
+244429f127	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	634	preserve	-				
+a355ba3232	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	656	preserve	-	>> 			
+6ef85c4373	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	656	preserve	-	! [			
+6f0363641e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	656	preserve	-	] 			
+fe7416faf9	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	656	log	-	 is: 			solver or UI reader debug text
+c45852fb51	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	656	preserve	-	+			
+ff4998d23c	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	656	preserve	-				
+b2ab2f45b4	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	706	internal-id	-	Order			code name matched against rule names
+3e5f85c041	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	721	preserve	-	>> 			
+f3e27ff785	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	721	log	-	! next card: 			solver or UI reader debug text
+e936ac5313	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	721	log	-	none			solver or UI reader debug text
+8cd2464e7b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	731	internal-id	-	Chaos			code name matched against rule names
+503ab95385	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	743	internal-id	-	Swap			code name matched against rule names
+82ac264634	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	757	preserve	-	>> 			
+4f6f8bfd2c	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	757	log	-	! blue[			solver or UI reader debug text
+580529b92d	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	757	preserve	-	]:			
+3bf7cde6d2	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	758	log	-	 <-> red[			solver or UI reader debug text
+e7742e90e7	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	758	preserve	-				
+6a6cf9425c	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	758	log	-	:Opt			solver or UI reader debug text
+bd017be545	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	758	preserve	-	]:			
+f3fa108cda	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	782	internal-id	-	Random			code name matched against rule names
+1175114f80	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	793	preserve	-	>> 			
+0c15ee3dc8	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	793	log	-	! blue deck:			solver or UI reader debug text
+e4ed24fe5f	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	802	internal-id	-	Draft	Draft=繪製#Addon:6682:0		code name matched against rule names
+0befc043bb	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameModifier.cs	834	log	-	FAILED to initialize modifiers!			solver or UI reader debug text
+eed8c943a1	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	71	log	-	Can't continue previous state: board[			solver or UI reader debug text
+c5afc78b33	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	71	log	-	] disappeared 			solver or UI reader debug text
+b2577749ef	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	77	log	-	Can't continue previous state: npc changed	NPC=NPC#glossary		solver or UI reader debug text
+aece83876e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	111	log	-	Can't continue previous state: modifiers changed			solver or UI reader debug text
+7b23fa6b10	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	121	log	-	Blue deck history cleared			solver or UI reader debug text
+ac2d0c3154	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	159	log	-	  board update: [			solver or UI reader debug text
+d4e6192067	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	159	preserve	-	] 			
+8df994fe18	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	159	preserve	-	: 			
+ce505a17ef	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	197	log	-	OnNewScan> board:			solver or UI reader debug text
+ae93611b90	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	197	log	-	changed			solver or UI reader debug text
+1fe241b0ab	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	197	log	-	same			solver or UI reader debug text
+3048607298	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	198	log	-	, blue:			solver or UI reader debug text
+30bc12ba86	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	198	log	-	changed			solver or UI reader debug text
+1da1a255f5	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	198	log	-	same			solver or UI reader debug text
+d5c17abf5b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	199	log	-	, red:			solver or UI reader debug text
+971f7d7f0e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	199	log	-	changed			solver or UI reader debug text
+1e6b3abcdf	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	199	log	-	same			solver or UI reader debug text
+b00e96ac1b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	200	log	-	, mods:			solver or UI reader debug text
+9987a3e720	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	200	log	-	changed			solver or UI reader debug text
+8451f58d6e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	200	log	-	same			solver or UI reader debug text
+9ac10d2c57	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	201	log	-	, continuePrev:			solver or UI reader debug text
+9fe14d3494	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	202	preserve	-	 => 			
+663d28a322	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	202	log	-	UPDATE[			solver or UI reader debug text
+d7dcb34da8	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	202	preserve	-	]			
+44f594048d	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	202	log	-	skip			solver or UI reader debug text
+77ad2ca51d	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	286	log	-	Red deck update, diff mode check... 			solver or UI reader debug text
+6713b7e255	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	287	log	-	bContinuePrevState:			solver or UI reader debug text
+3829b60d97	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	288	log	-	, cards(screen:			solver or UI reader debug text
+bc9ac3c29d	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	288	log	-	, prev:			solver or UI reader debug text
+3c512e4796	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	288	preserve	-	)=			
+0e7e1441f3	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	288	log	-	ok			solver or UI reader debug text
+ff1312a4cb	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	288	log	-	nope			solver or UI reader debug text
+62058b5b2e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	289	log	-	, other(screen:			solver or UI reader debug text
+9e7e85ef17	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	289	log	-	, prev:			solver or UI reader debug text
+66709a673a	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	289	preserve	-	)=			
+bed68aa446	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	289	log	-	ok			solver or UI reader debug text
+85b1b1fcb1	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	289	log	-	nope			solver or UI reader debug text
+06c4f8aa49	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	290	log	-	, board(screen:			solver or UI reader debug text
+24e8c72508	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	290	log	-	, prev:			solver or UI reader debug text
+7fb3bafc99	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	290	preserve	-	)=			
+31aba2d51b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	290	log	-	ok			solver or UI reader debug text
+60edabd6f4	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	290	log	-	nope			solver or UI reader debug text
+9312cc3bb8	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	310	log	-	  card[			solver or UI reader debug text
+57cf181cab	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	310	preserve	-	]:			
+22e4af796a	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	310	log	-	 => mark as used, disappeared from prev state			solver or UI reader debug text
+34d34da7bc	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	341	log	-	 card[			solver or UI reader debug text
+9bf9a0bfc8	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	341	preserve	-	]:			
+e82782cbe1	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	341	preserve	-	??			
+9a953bc8d7	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	342	log	-	 => numUnknown:			solver or UI reader debug text
+7b30015bce	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	342	log	-	, numKnown:			solver or UI reader debug text
+b74ea38f4a	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	342	log	-	, numHidden:			solver or UI reader debug text
+faced5490c	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	357	log	-	  blue[			solver or UI reader debug text
+ba410864f7	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	357	preserve	-	]:			
+61ea7e872e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	357	log	-	 => mark as used			solver or UI reader debug text
+45007c8e54	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	370	log	-	  card[			solver or UI reader debug text
+de5bf5c850	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	370	preserve	-	]:			
+6c633acaf1	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	370	log	-	 => mark as used, appeared on board[			solver or UI reader debug text
+0339f7c3db	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	370	log	-	], not used by blue			solver or UI reader debug text
+fceccc9828	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	391	log	-	 card[			solver or UI reader debug text
+48a582ce97	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	391	preserve	-	]:			
+dd4c49c702	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	391	preserve	-	??			
+ea7ca87194	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	391	log	-	 => used			solver or UI reader debug text
+b878fa09c5	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	398	log	-	   all cards are on hand and visible			solver or UI reader debug text
+7baecca64e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	407	log	-	   removing all unknown cards, numUnknownPlaced:			solver or UI reader debug text
+e582689e47	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	408	log	-	, numUnknownOnHand:			solver or UI reader debug text
+21e00099f2	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	408	log	-	, numKnownOnHand:			solver or UI reader debug text
+054dd5e02d	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	409	log	-	, numHidden:			solver or UI reader debug text
+4d090a6de7	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	409	log	-	, maxUnknownToUse:			solver or UI reader debug text
+3e10d60fb0	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	426	log	-	Red deck			solver or UI reader debug text
+2064ccd817	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	453	log	-	FindSwappedCard[			solver or UI reader debug text
+d9dca9c89d	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	453	log	-	]: screen:			solver or UI reader debug text
+1b64aff61b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	453	log	-	, expected:			solver or UI reader debug text
+591335b1aa	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	453	log	-	, redIdxScreen:			solver or UI reader debug text
+33a5d8cc95	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	463	log	-	FindSwappedCard: blue[			solver or UI reader debug text
+60319498b8	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	463	preserve	-	]:			
+2f6f045371	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	463	preserve	-	??			
+0fb6e4359b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	464	log	-	 <=> red[			solver or UI reader debug text
+d5ab87e6d6	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	464	preserve	-	]:			
+d7e4aa839b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	464	preserve	-	??			
+63535a3e49	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	465	log	-	, diffs:			solver or UI reader debug text
+8afcdbd0d2	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	465	log	-	, potentialSwaps:			solver or UI reader debug text
+b21731a28c	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	466	preserve	-	 => 			
+5563564dc6	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	466	log	-	SWAP			solver or UI reader debug text
+222b44f011	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	466	log	-	ignore			solver or UI reader debug text
+844902efcb	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	536	log	-	FindSwappedCardVisible: blue[			solver or UI reader debug text
+582ce58962	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	536	preserve	-	]:			
+3eaf603c70	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	536	preserve	-	??			
+91aa6c4d23	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	537	log	-	 <=> red[			solver or UI reader debug text
+23ec5e34fc	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	537	preserve	-	]:			
+f2a16b29fa	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	537	preserve	-	??			
+99ed6bb0e2	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	538	log	-	, boardMode:			solver or UI reader debug text
+ce9deba02b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	538	log	-	, diffs:			solver or UI reader debug text
+da46c4e2a2	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	538	preserve	-	 => 			
+56794e45ac	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	538	log	-	SWAP			solver or UI reader debug text
+06981a1474	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	538	log	-	ignore			solver or UI reader debug text
+d87e25ee35	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	574	log	-	FindCommonCards[			solver or UI reader debug text
+89cbb11370	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	574	preserve	-	]: 			
+996c19d9df	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	574	preserve	-	 x			
+faef826d68	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	574	log	-	 => not enough to decide!			solver or UI reader debug text
+d0a964c74d	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	574	preserve	-				
+ad78365bbf	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	600	log	-	DetectSwapOnGameStart: found empty blue card, skipping			solver or UI reader debug text
+13e04428bb	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	608	log	-	>> ignore swap checks			solver or UI reader debug text
+da51c5a192	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	623	log	-	Storing blue deck at[			solver or UI reader debug text
+4af0aae4dd	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	623	preserve	-	]: 			
+8dbaa236da	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	681	log	-	IsSuddenDeathRestart? numMismatchedCards:			solver or UI reader debug text
+9b67baf143	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameScreenMemory.cs	681	log	-	, numVisibleCards:			solver or UI reader debug text
+b7d155ae3b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	181	log	-	>> combo step: {0}			solver or UI reader debug text
+73d2e231f9	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	181	preserve	-	,			
+9a7895934b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	303	preserve	-	>> 			
+e33d8efac3	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	303	log	-	combo!			solver or UI reader debug text
+67f30bd5f0	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	303	preserve	-				
+02cd1900ff	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	303	preserve	-	 [			
+e1ddf6543b	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	303	preserve	-	] 			
+9ef9f04667	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	303	preserve	-	 => 			
+084b063902	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	330	log	-	>> blue:			solver or UI reader debug text
+52ddae96f0	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	330	log	-	 (in deck:	In Deck=已收錄#Addon:9515:0		solver or UI reader debug text
+ecc1c839b3	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	330	log	-	none			solver or UI reader debug text
+73a3f0fb92	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	330	log	-	), required:			solver or UI reader debug text
+ccf39ecb28	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSimulation.cs	330	preserve	-	 => 			
+a0996ddf2e	Saucy/TripleTriad/TriadBuddy/triad-shared/sources/gamelogic/TriadGameSolver.cs	51	log	-	{0}, score:{1}, win:{2:P0} ({3:0.##}/{4}), draw:{5:P0} ({6:0.##}/{7})			solver or UI reader debug text
+113901cf91	Saucy/TripleTriad/TriadBuddy/utils/CardUtils.cs	16	preserve	-	Ex.{0}			card number prefix; unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+aa27cc4224	Saucy/TripleTriad/TriadBuddy/utils/CardUtils.cs	19	preserve	-	No.{0}			card number prefix; unreachable: TriadBuddyPlugin.Plugin, which builds these windows, is never constructed in Saucy
+740270cacf	Saucy/TripleTriad/TriadBuddy/utils/CardUtils.cs	24	preserve	-	{0}★			
+fb088743d3	Saucy/TripleTriad/TriadBuddy/utils/GUINodeUtils.cs	231	preserve	-	,			
+3652a7f5a5	Saucy/TripleTriad/TriadBuddy/utils/GUINodeUtils.cs	238	preserve	-	,			
+bd45552a4e	Saucy/TripleTriad/TriadBuddy/utils/GUINodeUtils.cs	252	preserve	-	,			
+1d0ee4324f	Saucy/TripleTriad/TriadBuddy/utils/GUINodeUtils.cs	269	preserve	-				
+2eef58af60	Saucy/TripleTriad/TriadBuddy/utils/GUINodeUtils.cs	273	preserve	-				
+89350e0694	Saucy/TripleTriad/TriadBuddy/utils/GUINodeUtils.cs	274	log	-	{0}> '{1}' idx:{2}, children:{3}, type:{4}, addr:{5:X}, path:{6}			
+9915d49de3	Saucy/TripleTriad/TriadBuddy/utils/GameLogicStubs.cs	57	preserve	-	{0}:{1} '{2}'			
+7959eb35a1	Saucy/TripleTriad/TriadBuddy/utils/GameLogicStubs.cs	75	internal-id	-	de			language code or resource prefix
+b0720da488	Saucy/TripleTriad/TriadBuddy/utils/GameLogicStubs.cs	75	internal-id	-	en			language code or resource prefix
+38dce8fb18	Saucy/TripleTriad/TriadBuddy/utils/GameLogicStubs.cs	75	internal-id	-	fr			language code or resource prefix
+142bde5dc1	Saucy/TripleTriad/TriadBuddy/utils/GameLogicStubs.cs	75	internal-id	-	ja			language code or resource prefix
+d26abecdb9	Saucy/TripleTriad/TriadBuddy/utils/GameLogicStubs.cs	75	internal-id	-	cn			language code or resource prefix
+325dce9b76	Saucy/TripleTriad/TriadBuddy/utils/GameLogicStubs.cs	75	internal-id	-	ko			language code or resource prefix
+3a562f82bd	Saucy/TripleTriad/TriadBuddy/utils/GameLogicStubs.cs	108	preserve	-				

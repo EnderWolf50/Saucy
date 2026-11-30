@@ -55,6 +55,7 @@ public sealed class Saucy : IDalamudPlugin
     public Saucy(IDalamudPluginInterface pluginInterface)
     {
         ECommonsMain.Init(pluginInterface, this, ECommons.Module.All);
+        Loc.Init(pluginInterface);
         PunishLibMain.Init(pluginInterface, "Saucy", new AboutPlugin() { Sponsor = "https://ko-fi.com/taurenkey" });
         EzConfig.Migrate<Configuration>();
         C = EzConfig.Init<Configuration>();
@@ -64,7 +65,7 @@ public sealed class Saucy : IDalamudPlugin
 
         Svc.Commands.AddHandler(commandName, new CommandInfo(OnCommand)
         {
-            HelpMessage = "Opens the Saucy menu."
+            HelpMessage = Loc.T("Opens the Saucy menu.")
         });
 
         dataLoader = new GameDataLoader();
@@ -395,6 +396,7 @@ public sealed class Saucy : IDalamudPlugin
         LimbManager.Dispose();
         ModuleManager.Dispose();
         ECommonsMain.Dispose(); //Don't forget!
+        Loc.Dispose();
         P = null; //necessary to free the reference for GC
     }
 
@@ -411,7 +413,7 @@ public sealed class Saucy : IDalamudPlugin
                 if (args[1].ToLower() == "go")
                 {
                     TriadAutomater.ModuleEnabled = true;
-                    Svc.Chat.Print("[Saucy] Triad Module Enabled!");
+                    Svc.Chat.Print(Loc.T("[Saucy] Triad Module Enabled!"));
                     return;
                 }
 
@@ -421,12 +423,12 @@ public sealed class Saucy : IDalamudPlugin
                     if (int.TryParse(args[2], out var val))
                     {
                         TriadAutomater.PlayXTimes = true;
-                        Svc.Chat.Print("[Saucy] Play X Amount of Times Enabled!");
+                        Svc.Chat.Print(Loc.T("[Saucy] Play X Amount of Times Enabled!"));
                         TriadAutomater.NumberOfTimes = val;
                     }
                     else
                     {
-                        Svc.Chat.Print($"[Saucy] Incorrect value specified: {args[2]}");
+                        Svc.Chat.Print(Loc.F("[Saucy] Incorrect value specified: {0}", args[2]));
                     }
                     return;
                 }
@@ -434,7 +436,7 @@ public sealed class Saucy : IDalamudPlugin
                 if (args[1].ToLower() == "stop")
                 {
                     TriadAutomater.ModuleEnabled = false;
-                    Svc.Chat.Print("[Saucy] Triad Module Disabled!");
+                    Svc.Chat.Print(Loc.T("[Saucy] Triad Module Disabled!"));
                     return;
                 }
 
@@ -443,12 +445,12 @@ public sealed class Saucy : IDalamudPlugin
                     if (args[2].ToLower() == "any")
                     {
                         TriadAutomater.PlayUntilCardDrops = true;
-                        Svc.Chat.Print("[Saucy] Play Until Any Cards Drop Enabled!");
+                        Svc.Chat.Print(Loc.T("[Saucy] Play Until Any Cards Drop Enabled!"));
                     }
                     if (args[2].ToLower() == "all")
                     {
                         TriadAutomater.PlayUntilAllCardsDropOnce = true;
-                        Svc.Chat.Print("[Saucy] Play Until All Cards Drop from NPC at Least X Times Enabled!");
+                        Svc.Chat.Print(Loc.T("[Saucy] Play Until All Cards Drop from NPC at Least X Times Enabled!"));
                     }
 
                     if (int.TryParse(args[3], out var val))
