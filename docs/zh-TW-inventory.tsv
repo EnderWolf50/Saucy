@@ -315,11 +315,11 @@ ec878fa0b4	Saucy/PluginUI.cs	481	translate	P1	Select Sound		選擇音效
 35fc9301dd	Saucy/PluginUI.cs	482	internal-id	-				
 bc82258a9e	Saucy/PluginUI.cs	484	internal-id	-	Sounds			folder, file or addon name
 73d643be44	Saucy/PluginUI.cs	487	preserve	-	{0}			
-e9f7311ab7	Saucy/PluginUI.cs	497	translate	P1	Open Sound Folder		開啟音效資料夾	
+e9f7311ab7	Saucy/PluginUI.cs	497	translate	P1	Open Sound Folder	folder=資料夾#glossary	開啟音效資料夾	
 917fbed7a5	Saucy/PluginUI.cs	499	preserve	-	explorer.exe			
 6ab714fa2a	Saucy/PluginUI.cs	499	preserve	-	{0}			
 511bfc7573	Saucy/PluginUI.cs	499	internal-id	-	Sounds			folder, file or addon name
-8583a31a3b	Saucy/PluginUI.cs	501	translate	P1	Drop any MP3 files into the sound folder to add your own custom sounds.		將任何 MP3 檔案放入音效資料夾，即可加入自訂音效。	
+8583a31a3b	Saucy/PluginUI.cs	501	translate	P1	Drop any MP3 files into the sound folder to add your own custom sounds.	folder=資料夾#glossary	將任何 MP3 檔案放入音效資料夾，即可加入自訂音效。	
 2917140eae	Saucy/PluginUI.cs	511	translate	P1	"How to use: Click ""Enable Cuff Module"" then walk up to a Cuff-a-cur machine."	Cuff-a-Cur=重擊伽美什#Addon:9988:0;Cuff-a-Cur machine=重擊伽美什#Item:22578:0	使用方式：點擊「啟用重擊伽美什模組」，然後走到重擊伽美什機台前。	
 131f14e844	Saucy/PluginUI.cs	514	translate	P1	Enable Cuff Module	Cuff=重擊伽美什#Addon:9988:0	啟用重擊伽美什模組	
 fe5846dc2b	Saucy/PluginUI.cs	521	translate	P1	Play X Amount of Times		遊玩 X 次	
@@ -331,11 +331,11 @@ bfe29bb0bd	Saucy/PluginUI.cs	552	translate	P1	Select Sound		選擇音效
 e5450a7608	Saucy/PluginUI.cs	553	internal-id	-				
 d1442e5565	Saucy/PluginUI.cs	555	internal-id	-	Sounds			folder, file or addon name
 949071a035	Saucy/PluginUI.cs	558	preserve	-	{0}			
-ce1c9356e4	Saucy/PluginUI.cs	568	translate	P1	Open Sound Folder		開啟音效資料夾	
+ce1c9356e4	Saucy/PluginUI.cs	568	translate	P1	Open Sound Folder	folder=資料夾#glossary	開啟音效資料夾	
 d49538af3b	Saucy/PluginUI.cs	570	preserve	-	explorer.exe			
 01155b1988	Saucy/PluginUI.cs	570	preserve	-	{0}			
 e415cf01ab	Saucy/PluginUI.cs	570	internal-id	-	Sounds			folder, file or addon name
-7867c4d60e	Saucy/PluginUI.cs	572	translate	P1	Drop any MP3 files into the sound folder to add your own custom sounds.		將任何 MP3 檔案放入音效資料夾，即可加入自訂音效。	
+7867c4d60e	Saucy/PluginUI.cs	572	translate	P1	Drop any MP3 files into the sound folder to add your own custom sounds.	folder=資料夾#glossary	將任何 MP3 檔案放入音效資料夾，即可加入自訂音效。	
 77202b5a56	Saucy/PluginUI.cs	583	translate	P2	GateType: {0}		GateType：{0}	
 63f3ceee23	Saucy/PluginUI.cs	584	translate	P2	GatePositionType: {0}		GatePositionType：{0}	
 a5b29ce154	Saucy/PluginUI.cs	585	translate	P2	Flags: {0}		Flags：{0}	
