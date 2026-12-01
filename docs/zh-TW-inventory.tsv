@@ -204,25 +204,28 @@ e7b09adde9	Saucy/OutOnALimb/LimbManager.cs	475	translate	P1	Required framerate: 
 27b797b39e	Saucy/OutOnALimb/LimbManager.cs	480	translate	P1	Default		預設	
 ec1268ecf1	Saucy/OutOnALimb/LimbManager.cs	482	translate	P1	Stop at remaining time with big win		大獎時於剩餘時間停止	
 cf9579ddd6	Saucy/OutOnALimb/LimbManager.cs	484	translate	P1	Stop at remaining time with little win		小獎時於剩餘時間停止	
-2a619ecc48	Saucy/OutOnALimb/LimbManager.cs	504	preserve	-	MiniGameAimg			
-05650c4fd1	Saucy/OutOnALimb/LimbManager.cs	510	translate	P2	Yes		是	
-220bcd4358	Saucy/OutOnALimb/LimbManager.cs	511	translate	P2	Reference: {0}		參考：{0}	
-1ba532f52c	Saucy/OutOnALimb/LimbManager.cs	512	translate	P2	Cursor: {0}		游標：{0}	
-24e7f4f0ae	Saucy/OutOnALimb/LimbManager.cs	516	preserve	-	MiniGameBotanist			
-44f8dce036	Saucy/OutOnALimb/LimbManager.cs	521	translate	P2	Cursor: {0}		游標：{0}	
-bce9551b98	Saucy/OutOnALimb/LimbManager.cs	522	translate	P2	Only request		僅請求	
-1c3186e93a	Saucy/OutOnALimb/LimbManager.cs	524	translate	P2	Request input		請求輸入	
-3ed5744773	Saucy/OutOnALimb/LimbManager.cs	526	translate	P2	Request		請求	
-5671ac937a	Saucy/OutOnALimb/LimbManager.cs	528	translate	P2	Reset		重設	
-622364252d	Saucy/OutOnALimb/LimbManager.cs	529	translate	P2	Button enabled: {0}		按鈕已啟用：{0}	
-d0c34a4785	Saucy/OutOnALimb/LimbManager.cs	530	translate	P2	Seconds remaining: {0}		剩餘秒數：{0}	
-ab7c559939	Saucy/OutOnALimb/LimbManager.cs	531	translate	P2	Click		點擊	
-c96dbd0a5e	Saucy/OutOnALimb/LimbManager.cs	538	translate	P2	Next: {0}, MinIndex: {1}, rec={2}		下一個：{0}，MinIndex：{1}，rec={2}	
-5f07a4ffef	Saucy/OutOnALimb/LimbManager.cs	539	translate	P2	Starting points:\n{0}		起始點：\n{0}	
-45d4a3086a	Saucy/OutOnALimb/LimbManager.cs	539	preserve	-	, 			
-5eec8f68c1	Saucy/OutOnALimb/LimbManager.cs	540	translate	P2	Results:\n{0}		結果：\n{0}	
-851aefae6b	Saucy/OutOnALimb/LimbManager.cs	540	preserve	-	{0}={1}			
-59605a0c39	Saucy/OutOnALimb/LimbManager.cs	540	preserve	-	\n			
+641fc8c82a	Saucy/OutOnALimb/LimbManager.cs	504	translate	P1	Titan	Titan=泰坦#BNpcName:1801:0	泰坦	
+8cecfc3dee	Saucy/OutOnALimb/LimbManager.cs	505	translate	P1	Morbol	Morbol=毛爾波爾#Addon:12354:0	毛爾波爾	
+0be570578d	Saucy/OutOnALimb/LimbManager.cs	506	translate	P1	Cactuar	Cactuar=仙人掌怪#Addon:12351:0	仙人掌怪	
+2a619ecc48	Saucy/OutOnALimb/LimbManager.cs	511	preserve	-	MiniGameAimg			
+05650c4fd1	Saucy/OutOnALimb/LimbManager.cs	517	translate	P2	Yes		是	
+220bcd4358	Saucy/OutOnALimb/LimbManager.cs	518	translate	P2	Reference: {0}		參考：{0}	
+1ba532f52c	Saucy/OutOnALimb/LimbManager.cs	519	translate	P2	Cursor: {0}		游標：{0}	
+24e7f4f0ae	Saucy/OutOnALimb/LimbManager.cs	523	preserve	-	MiniGameBotanist			
+44f8dce036	Saucy/OutOnALimb/LimbManager.cs	528	translate	P2	Cursor: {0}		游標：{0}	
+bce9551b98	Saucy/OutOnALimb/LimbManager.cs	529	translate	P2	Only request		僅請求	
+1c3186e93a	Saucy/OutOnALimb/LimbManager.cs	531	translate	P2	Request input		請求輸入	
+3ed5744773	Saucy/OutOnALimb/LimbManager.cs	533	translate	P2	Request		請求	
+5671ac937a	Saucy/OutOnALimb/LimbManager.cs	535	translate	P2	Reset		重設	
+622364252d	Saucy/OutOnALimb/LimbManager.cs	536	translate	P2	Button enabled: {0}		按鈕已啟用：{0}	
+d0c34a4785	Saucy/OutOnALimb/LimbManager.cs	537	translate	P2	Seconds remaining: {0}		剩餘秒數：{0}	
+ab7c559939	Saucy/OutOnALimb/LimbManager.cs	538	translate	P2	Click		點擊	
+c96dbd0a5e	Saucy/OutOnALimb/LimbManager.cs	545	translate	P2	Next: {0}, MinIndex: {1}, rec={2}		下一個：{0}，MinIndex：{1}，rec={2}	
+5f07a4ffef	Saucy/OutOnALimb/LimbManager.cs	546	translate	P2	Starting points:\n{0}		起始點：\n{0}	
+45d4a3086a	Saucy/OutOnALimb/LimbManager.cs	546	preserve	-	, 			
+5eec8f68c1	Saucy/OutOnALimb/LimbManager.cs	547	translate	P2	Results:\n{0}		結果：\n{0}	
+851aefae6b	Saucy/OutOnALimb/LimbManager.cs	547	preserve	-	{0}={1}			
+59605a0c39	Saucy/OutOnALimb/LimbManager.cs	547	preserve	-	\n			
 6098734a08	Saucy/OutOnALimb/ReaderMiniGameBotanist.cs	21	preserve	-	:			
 caacf88acc	Saucy/PluginUI.cs	25	preserve	-	Saucy			
 8fbdf7b201	Saucy/PluginUI.cs	48	internal-id	-				

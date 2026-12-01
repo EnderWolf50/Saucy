@@ -464,7 +464,7 @@ public unsafe class LimbManager : IDisposable
 
         ImGui.Separator();
         ImGui.SetNextItemWidth(100f);
-        save |= ImGuiEx.EnumCombo(Loc.T("Difficulty"), ref Cfg.LimbDifficulty);
+        save |= ImGuiEx.EnumCombo(Loc.T("Difficulty"), ref Cfg.LimbDifficulty, DifficultyNames());
         ImGui.SetNextItemWidth(100f);
         save |= ImGuiEx.SliderInt(Loc.T($"Tolerance"), ref Cfg.Tolerance.ValidateRange(1, 4), 1, 4);
         ImGui.SameLine();
@@ -497,6 +497,13 @@ public unsafe class LimbManager : IDisposable
         [LimbDifficulty.Titan] = 41,
         [LimbDifficulty.Morbol] = 44,
         [LimbDifficulty.Cactuar] = 47,
+    };
+    // Display names for the difficulty combo; the value saved is the enum, and outside tw each name is the enum name.
+    private static Dictionary<LimbDifficulty, string> DifficultyNames() => new()
+    {
+        [LimbDifficulty.Titan] = Loc.T("Titan"),
+        [LimbDifficulty.Morbol] = Loc.T("Morbol"),
+        [LimbDifficulty.Cactuar] = Loc.T("Cactuar"),
     };
     public void DrawDebug()
     {
